@@ -1,0 +1,434 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --st-bg: #080d14;
+    --st-surface: rgba(17, 25, 39, 0.72);
+    --st-card: rgba(24, 34, 52, 0.62);
+    --st-card-hover: rgba(30, 44, 68, 0.78);
+    --st-border: rgba(255, 255, 255, 0.09);
+    --st-border-strong: rgba(255, 255, 255, 0.16);
+    --st-cyan: #0ea5e9;
+    --st-cyan-bright: #38bdf8;
+    --st-blue: #2563eb;
+    --st-text: #f1f5f9;
+    --st-muted: #94a3b8;
+    --st-dim: #64748b;
+}
+
+html,
+body {
+    background-color: var(--st-bg) !important;
+    background-image:
+        radial-gradient(ellipse 80% 50% at 15% 10%, rgba(14, 165, 233, 0.18), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 85% 85%, rgba(37, 99, 235, 0.22), transparent 60%),
+        linear-gradient(125deg, #070b12 0%, #0d1b2e 32%, #09101a 52%, #102a49 74%, #070b12 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--st-text) !important;
+    font-family: 'Inter', 'Poppins', system-ui, -apple-system, sans-serif !important;
+}
+
+/* Custom Dark Glass Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: rgba(8, 13, 20, 0.8);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.25);
+    border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(14, 165, 233, 0.7);
+}
+
+/* Glass Surface Helper */
+.st-glass {
+    background: var(--st-card);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--st-border);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.08),
+        0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.st-glass-pill {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Glassy Module Card (.st-card) */
+.st-card {
+    position: relative;
+    background: linear-gradient(160deg, rgba(30, 42, 64, 0.65) 0%, rgba(17, 25, 39, 0.72) 100%);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid var(--st-border);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.09),
+        0 10px 30px rgba(0, 0, 0, 0.32);
+    text-decoration: none;
+}
+
+.st-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(14, 165, 233, 0.18) 0%, transparent 55%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+.st-card:hover {
+    background: linear-gradient(160deg, rgba(35, 52, 80, 0.78) 0%, rgba(18, 28, 46, 0.85) 100%);
+    border-color: rgba(56, 189, 248, 0.65);
+    transform: translateY(-4px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.16),
+        0 0 0 1px rgba(14, 165, 233, 0.35),
+        0 16px 36px -6px rgba(14, 165, 233, 0.24);
+}
+
+.st-card:hover::before {
+    opacity: 1;
+}
+
+.st-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    position: relative;
+    z-index: 2;
+}
+
+.st-icon-badge {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    backdrop-filter: blur(8px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.st-watermark {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    font-size: 2.8rem;
+    color: rgba(148, 163, 184, 0.08);
+    pointer-events: none;
+    transition: color 0.25s ease, transform 0.25s ease;
+    z-index: 1;
+}
+
+.st-card:hover .st-watermark {
+    color: rgba(56, 189, 248, 0.18);
+    transform: scale(1.08);
+}
+
+.st-card-title {
+    color: #f8fafc;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.st-card-subtitle {
+    color: var(--st-muted);
+    font-size: 0.78rem;
+    margin-top: 2px;
+    line-height: 1.35;
+}
+
+.st-card-desc {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    margin: 10px 0 12px 0;
+    line-height: 1.4;
+    position: relative;
+    z-index: 2;
+}
+
+/* Glassy Card Action Button */
+.st-card-btn {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 7px 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.22s ease;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 2;
+}
+
+.st-card:hover .st-card-btn {
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.88) 0%, rgba(37, 99, 235, 0.9) 100%);
+    color: #ffffff;
+    border-color: rgba(56, 189, 248, 0.75);
+    box-shadow: 0 6px 18px rgba(14, 165, 233, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Global Glassy Buttons across Sub-Pages */
+body:not(.st-print-mode) button:not(.st-raw-btn),
+body:not(.st-print-mode) a.rounded-lg,
+body:not(.st-print-mode) a.rounded-xl {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transition: all 0.2s ease;
+}
+
+body:not(.st-print-mode) .bg-black {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    color: #f1f5f9 !important;
+}
+body:not(.st-print-mode) .bg-black:hover {
+    background: rgba(14, 165, 233, 0.28) !important;
+    border-color: rgba(56, 189, 248, 0.55) !important;
+}
+
+body:not(.st-print-mode) .bg-blue-500,
+body:not(.st-print-mode) .bg-blue-600,
+body:not(.st-print-mode) .bg-sky-500 {
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.85), rgba(37, 99, 235, 0.88)) !important;
+    border: 1px solid rgba(56, 189, 248, 0.45) !important;
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+}
+
+body:not(.st-print-mode) .bg-green-500,
+body:not(.st-print-mode) .bg-green-600,
+body:not(.st-print-mode) .bg-emerald-500 {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.82), rgba(5, 150, 105, 0.88)) !important;
+    border: 1px solid rgba(52, 211, 153, 0.4) !important;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+}
+
+body:not(.st-print-mode) .bg-purple-500,
+body:not(.st-print-mode) .bg-purple-600 {
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.82), rgba(126, 34, 206, 0.88)) !important;
+    border: 1px solid rgba(192, 132, 252, 0.4) !important;
+    box-shadow: 0 4px 14px rgba(168, 85, 247, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+}
+
+body:not(.st-print-mode) .bg-yellow-500 {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.85), rgba(217, 119, 6, 0.9)) !important;
+    border: 1px solid rgba(251, 191, 36, 0.45) !important;
+}
+
+body:not(.st-print-mode) .bg-red-500,
+body:not(.st-print-mode) .bg-red-600 {
+    background: linear-gradient(135deg, rgba(244, 63, 94, 0.82), rgba(225, 29, 72, 0.88)) !important;
+    border: 1px solid rgba(251, 113, 133, 0.4) !important;
+}
+
+/* Global Frosted Glass Cards, Modals & Containers */
+body:not(.st-print-mode) .bg-white:not(.st-keep-light) {
+    background: rgba(24, 34, 52, 0.68) !important;
+    backdrop-filter: blur(18px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+    color: var(--st-text) !important;
+    border-color: var(--st-border) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 32px rgba(0, 0, 0, 0.32) !important;
+}
+
+/* Glassy Modals (centered overlays like Brainstorm Session in reference) */
+body:not(.st-print-mode) .fixed.inset-0 {
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    background-color: rgba(5, 10, 18, 0.65) !important;
+}
+
+body:not(.st-print-mode) .fixed.inset-0 .bg-white {
+    background: rgba(25, 35, 54, 0.86) !important;
+    backdrop-filter: blur(24px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(150%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 18px !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 24px 60px rgba(0, 0, 0, 0.55) !important;
+}
+
+body:not(.st-print-mode) .bg-gray-50,
+body:not(.st-print-mode) .bg-gray-100 {
+    background: rgba(17, 25, 39, 0.62) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    color: var(--st-text) !important;
+    border-color: var(--st-border) !important;
+}
+
+body:not(.st-print-mode) .bg-gray-200,
+body:not(.st-print-mode) .bg-gray-300 {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #e2e8f0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+body:not(.st-print-mode) .text-gray-900,
+body:not(.st-print-mode) .text-gray-800,
+body:not(.st-print-mode) .text-gray-700,
+body:not(.st-print-mode) .text-black {
+    color: #f1f5f9 !important;
+}
+
+body:not(.st-print-mode) .text-gray-600,
+body:not(.st-print-mode) .text-gray-500,
+body:not(.st-print-mode) .text-gray-400 {
+    color: var(--st-muted) !important;
+}
+
+body:not(.st-print-mode) .border,
+body:not(.st-print-mode) .border-gray-200,
+body:not(.st-print-mode) .border-gray-300,
+body:not(.st-print-mode) .border-black {
+    border-color: var(--st-border) !important;
+}
+
+/* Glassy Inputs, Selects, Textareas */
+body:not(.st-print-mode) input:not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="color"]),
+body:not(.st-print-mode) select,
+body:not(.st-print-mode) textarea {
+    background: rgba(10, 16, 26, 0.65) !important;
+    backdrop-filter: blur(10px) !important;
+    color: #f1f5f9 !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+body:not(.st-print-mode) input:focus,
+body:not(.st-print-mode) select:focus,
+body:not(.st-print-mode) textarea:focus {
+    border-color: var(--st-cyan) !important;
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.25) !important;
+    outline: none !important;
+}
+
+body:not(.st-print-mode) input::placeholder,
+body:not(.st-print-mode) textarea::placeholder {
+    color: #64748b !important;
+}
+
+/* Glassy Tables */
+body:not(.st-print-mode) table {
+    background: rgba(20, 29, 46, 0.6) !important;
+    backdrop-filter: blur(16px) saturate(135%) !important;
+    -webkit-backdrop-filter: blur(16px) saturate(135%) !important;
+    color: var(--st-text) !important;
+    border: 1px solid var(--st-border) !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+}
+
+body:not(.st-print-mode) thead th {
+    background: rgba(14, 165, 233, 0.12) !important;
+    color: #38bdf8 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+body:not(.st-print-mode) tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+    background: transparent !important;
+    transition: background-color 0.15s ease;
+}
+
+body:not(.st-print-mode) tbody tr:hover {
+    background: rgba(14, 165, 233, 0.1) !important;
+}
+
+body:not(.st-print-mode) tbody tr.bg-red-100 {
+    background: rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Custom Select Dropdown */
+.custom-select-trigger {
+    background: rgba(10, 16, 26, 0.65) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    color: #e2e8f0 !important;
+}
+.custom-select-dropdown {
+    background: rgba(22, 32, 50, 0.92) !important;
+    backdrop-filter: blur(18px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    color: #e2e8f0 !important;
+}
+.custom-select-search {
+    background: rgba(10, 16, 26, 0.8) !important;
+    color: #f1f5f9 !important;
+    border-bottom: 1px solid var(--st-border) !important;
+}
+.custom-select-option:hover,
+.custom-select-option.selected {
+    background-color: rgba(14, 165, 233, 0.25) !important;
+    color: #ffffff !important;
+}
+
+/* Loading overlay */
+.loading-overlay {
+    background-color: rgba(8, 13, 20, 0.88) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Semantic badges stay readable on dark glass */
+.bg-green-100 {
+    background-color: rgba(16, 185, 129, 0.18) !important;
+    color: #34d399 !important;
+    border-color: rgba(16, 185, 129, 0.35) !important;
+}
+.text-green-700, .text-green-800 {
+    color: #34d399 !important;
+}
+.bg-red-100 {
+    background-color: rgba(239, 68, 68, 0.18) !important;
+    color: #f87171 !important;
+    border-color: rgba(239, 68, 68, 0.35) !important;
+}
+.text-red-700, .text-red-800 {
+    color: #f87171 !important;
+}
+.bg-yellow-100 {
+    background-color: rgba(245, 158, 11, 0.18) !important;
+    color: #fbbf24 !important;
+    border-color: rgba(245, 158, 11, 0.35) !important;
+}
+.text-yellow-800 {
+    color: #fbbf24 !important;
+}
+.bg-blue-100 {
+    background-color: rgba(14, 165, 233, 0.18) !important;
+    color: #38bdf8 !important;
+    border-color: rgba(14, 165, 233, 0.35) !important;
+}
+.text-blue-800 {
+    color: #38bdf8 !important;
+}

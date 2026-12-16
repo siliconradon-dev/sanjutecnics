@@ -1,0 +1,280 @@
+@include('layouts.header')
+
+<style>
+    @media (max-width: 768px) {
+
+        /* Hide columns that you don't want to display on mobile */
+        #itemsTable td.hidden,
+        #itemsTable th.hidden {
+            display: none;
+        }
+
+        /* Adjust the layout of the table for mobile screens */
+        #itemsTable {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        #itemsTable td,
+        #itemsTable th {
+            padding: 10px;
+            text-align: left;
+        }
+
+        #itemsTable td {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Create a card-like structure for each row on mobile */
+        #itemsTable tr {
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        #itemsTable tr td:first-child {
+            font-weight: bold;
+        }
+
+        #itemsTable td span {
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* Stack the "manage" buttons in a column on mobile */
+        #itemsTable td button {
+            display: block;
+            width: 100%;
+            margin-bottom: 5px;
+        }
+    }
+</style>
+
+<div class="flex flex-col h-5/6">
+    <!--breadcrumbs-->
+    <div class="px-12 py-1 max-sm:px-6">
+        <nav class="flex justify-between w-full" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+                <li class="inline-flex items-center">
+                    <p class="inline-flex items-center text-sm font-medium text-gray-700">
+                        <svg class="w-3 h-3 me-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="m19.707 9.293-2-2-7-7a1 1 0 0 0-1.414 0l-7 7-2 2a1 1 0 0 0 1.414 1.414L2 10.414V18a2 2 0 0 0 2 2h3a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h3a2 2 0 0 0 2-2v-7.586l.293.293a1 1 0 0 0 1.414-1.414Z" />
+                        </svg>
+                        Main Panel
+                    </p>
+                </li>
+                <li>
+                    <div class="flex items-center">
+                        <svg class="w-3 h-3 mx-1 text-gray-400 rtl:rotate-180" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="m1 9 4-4-4-4" />
+                        </svg>
+                        <p class="text-sm font-medium text-gray-700 ms-1 md:ms-2">Fruit Baskets</p>
+                    </div>
+                </li>
+                <li aria-current="page">
+                    <div class="flex items-center">
+                        <svg class="w-3 h-3 mx-1 text-gray-400 rtl:rotate-180" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="m1 9 4-4-4-4" />
+                        </svg>
+                        <p class="text-sm font-medium text-gray-700 ms-1 md:ms-2">View Baskets</p>
+                    </div>
+                </li>
+            </ol>
+            <!-- Right side buttons -->
+        </nav>
+    </div>
+
+    <!--search-->
+    <div class="flex items-center justify-between w-full gap-3 px-12 py-1 max-sm:px-6 max-md:w-full max-md:flex-col">
+        <div class="flex items-center justify-between px-0 py-2 gap-2 max-md:w-full">
+            <label for="search_item" class="text-xs">Search</label>
+            <form method="GET" action="{{ url('fruit-mgmt/view-baskets') }}"
+                class="flex items-center gap-2 max-md:w-full">
+                <input type="text" name="search" id="searchItemName" value="{{ request('search') }}"
+                    class="block w-full p-2 text-sm text-gray-900 border border-gray-300 rounded-lg md:p-3 bg-gray-50 focus:ring-blue-500 focus:border-blue-500"
+                    placeholder="Enter item name" required />
+                <button type="submit"
+                    class="py-2 md:py-3 px-4 md:px-6 bg-[#47891E] text-white rounded-lg text-sm md:text-base">
+                    Search
+                </button>
+            </form>
+
+            <button type="button"
+                class="py-2 md:py-3 px-4 md:px-6 bg-[#000000] text-white rounded-lg text-sm md:text-base"
+                onclick="window.location.href='/fruit-mgmt/view-baskets'">Reset</button>
+        </div>
+        <span class="flex items-center gap-3 w-fit max-md:w-full">
+            <input type="number" id="col_num"
+                class="block w-full p-2 text-xs text-gray-900 border border-gray-300 rounded-lg md:p-3 md:text-sm bg-gray-50 focus:ring-blue-500 focus:border-blue-500"
+                placeholder="10" min="1" oninput="showEntries()" required />
+            Entries
+        </span>
+    </div>
+    <!--btn controls-->
+
+    <!--table-->
+    <div>
+        <center>@include('_message')</center>
+    </div>
+    <div class="flex flex-col px-12 py-1 overflow-y-auto bg-white max-sm:px-6">
+        <span></span>
+        <!--table from flowbite-->
+        <div class="relative overflow-x-auto">
+            <table id="itemsTable" class="w-full text-sm text-left text-gray-500 rtl:text-right">
+                <thead class="text-xs text-white uppercase bg-[#47891E]">
+                    <tr>
+                        <th scope="col" class="px-4 py-2 rounded-tl-lg">#</th>
+                        <th scope="col" class="px-4 py-2">Basket Name</th>
+                        <th scope="col" class="px-4 py-2">Basket Code</th>
+                        <th scope="col" class="px-4 py-2">Qty</th>
+                        <th scope="col" class="px-4 py-2">Category</th>
+                        <th scope="col" class="px-4 py-2 rounded-tr-lg">Toggle Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach($fruitBaskets as $key => $basket)
+                    <tr class="text-black bg-white border-2">
+                        <td scope="row" class="px-4 py-2 font-medium whitespace-nowrap">{{ $key + 1 }}</td>
+                        <td class="px-4 py-2 item-name">{{ $basket->name }}</td>
+                        <td class="px-4 py-2">{{ $basket->code }}</td>
+                        <td class="px-4 py-2">{{ $basket->qty }}</td>
+                        <td class="px-4 py-2">{{ $basket->category ?? 'N/A' }}</td>
+                        <td class="px-4 py-2">
+                            <button class="p-2 text-white border-2 rounded-lg qr-code-btn {{ $basket->status == 'active' ? 'bg-green-600' : 'bg-black' }}"
+                                data-item-code="{{ $basket->code }}" onclick="toggleStatus(this)">
+                                {{ $basket->status == 'active' ? 'Active' : 'Inactive' }}
+                            </button>
+                        </td>
+                    </tr>
+                    @endforeach
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<!-- Pagination links -->
+{{-- <div class="flex justify-center p-1 mt-1 mb-6">
+    <div class="pagination">
+        {{ $fruitBaskets->links('vendor.pagination.tailwind') }}
+    </div>
+</div> --}}
+
+</div>
+
+<div class="flex-grow"></div>
+@include('layouts.footer')
+
+
+<!-- Include the necessary libraries for QR Code and Barcode generation -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.4.4/build/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+
+<script>
+    function searchItems() {
+        const searchValue = document.getElementById('searchItemName').value.toLowerCase();
+        const rows = document.querySelectorAll('#itemsTable tbody tr');
+
+        rows.forEach(row => {
+            const itemName = row.querySelector('.item-name').textContent.toLowerCase();
+
+            // Show row if the item name includes the search text; otherwise, hide it
+            if (itemName.includes(searchValue)) {
+                row.style.display = ''; // Show row
+            } else {
+                row.style.display = 'none'; // Hide row
+            }
+        });
+    }
+    function showEntries() {
+        const rows = document.querySelectorAll('#itemsTable tbody tr'); // Target the suppliersTable
+        let entries = document.getElementById('col_num').value;
+
+        // Set default value of 30 if input is empty or invalid
+        if (!entries || entries <= 0) {
+            entries = 30;
+        }
+
+        rows.forEach((row, index) => {
+            if (index < entries) {
+                row.style.display = ''; // Show row
+            } else {
+                row.style.display = 'none'; // Hide row
+            }
+        });
+    }
+    
+    const rowsPerPage = 10;
+    const table = document.getElementById('itemsTable');
+    const pagination = document.getElementById('pagination');
+    const rows = table.querySelectorAll('tbody tr');
+    const totalPages = Math.ceil(rows.length / rowsPerPage);
+
+    let currentPage = 1;
+
+    function showPage(page) {
+        currentPage = page;
+
+        // Hide all rows
+        rows.forEach((row, index) => {
+            row.style.display = 'none';
+        });
+
+        // Show only the rows for the current page
+        const start = (page - 1) * rowsPerPage;
+        const end = start + rowsPerPage;
+        for (let i = start; i < end && i < rows.length; i++) {
+            rows[i].style.display = '';
+        }
+    }
+
+    // Initialize the table with the first page
+    showPage(1);
+    
+    window.appBaseURL = "{{ env('APP_URL_QR') }}";
+
+    // Barcode generation event listener
+    document.querySelectorAll('.barcode-btn').forEach(button => {
+        button.addEventListener('click', function() {
+            const itemCode = this.getAttribute('data-item-code');
+            generateBarcode(itemCode);
+        });
+    });
+    
+    function toggleStatus(button) {
+        const code = button.getAttribute('data-item-code');
+
+        fetch("{{ route('toggle_basket_status') }}", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "X-CSRF-TOKEN": document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
+            },
+            body: JSON.stringify({ code }),
+        })
+        .then(response => {
+            if (!response.ok) throw new Error('Network error');
+            return response.json();
+        })
+        .then(data => {
+            if (data.success) {
+                // Update button text and color dynamically
+                button.textContent = data.status === 'active' ? 'Active' : 'Inactive';
+                button.classList.toggle('bg-green-600', data.status === 'active');
+                button.classList.toggle('bg-black', data.status !== 'active');
+            } else {
+                alert(data.message || 'Failed to update status');
+            }
+        })
+        .catch(error => {
+            console.error(error);
+            alert('Error toggling status');
+        });
+    }
+</script>

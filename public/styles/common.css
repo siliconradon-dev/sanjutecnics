@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Poppins", serif;
+}
+
+/*
+*** For searcheable combo boxes
+*/
+
+.custom-select {
+    position: relative;
+    width: 100%;
+}
+
+.custom-select-trigger {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    background: rgb(249 250 251);
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #718096;
+}
+
+.custom-select-trigger::after{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+
+.custom-select-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    background: white;
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.custom-select-search {
+    width: 100%;
+    padding: 0.5rem;
+    border-bottom: 1px solid #eee;
+    outline: none;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+}
+
+.custom-select-option {
+    padding: 0.5rem;
+    cursor: pointer;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+}
+
+.custom-select-option:hover {
+    background-color: #f0f0f0;
+}
+
+.custom-select-option.selected {
+    background-color: #e0e0e0;
+}
+
+.mpc-bg-red        { background-color: #e74c3c !important; }  /* Red */
+.mpc-bg-orange     { background-color: #e67e22 !important; }  /* Orange */
+.mpc-bg-yellow     { background-color: #f1c40f !important; }  /* Yellow */
+.mpc-bg-green      { background-color: #27ae60 !important; }  /* Green */
+.mpc-bg-teal       { background-color: #1abc9c !important; }  /* Teal */
+.mpc-bg-blue       { background-color: #2980b9 !important; }  /* Blue */
+.mpc-bg-navy       { background-color: #2c3e50 !important; }  /* Navy */
+.mpc-bg-purple     { background-color: #8e44ad !important; }  /* Purple */
+.mpc-bg-pink       { background-color: #fd79a8 !important; }  /* Pink */
+.mpc-bg-brown      { background-color: #6d4c41 !important; }  /* Brown */
+.mpc-bg-gray       { background-color: #7f8c8d !important; }  /* Gray */
+.mpc-bg-black      { background-color: #000000 !important; }  /* Black */
+.mpc-bg-silver     { background-color: #bdc3c7 !important; }  /* Silver */
+.mpc-bg-lime       { background-color: #a4de02 !important; }  /* Lime Green */
+.mpc-bg-cyan       { background-color: #00bcd4 !important; }  /* Cyan */

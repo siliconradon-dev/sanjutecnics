@@ -1,0 +1,3367 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1760212494114,
+    "data": [
+        {
+            "type": "file",
+            "name": ".editorconfig",
+            "size": 258,
+            "hash": "d9a5756ca5adea55000be0ee4f5af68946e3554c986981b7f8e35e7acaad28fa"
+        },
+        {
+            "type": "file",
+            "name": ".env.example",
+            "size": 1106,
+            "hash": "7ccfc50b924d5fd3ee88e6b7dd30de03dcc75970d5939ee75f723676da156a73"
+        },
+        {
+            "type": "file",
+            "name": ".htaccess",
+            "size": 378,
+            "hash": "0407a037ac2f2227faefaf779c8486480780869727e5fad93ce707e22fd53196"
+        },
+        {
+            "type": "file",
+            "name": "README.md",
+            "size": 23,
+            "hash": "a9d3c595e995516c15dae2c12140adbcff0a4c9248906e762c09b7cbddab3577"
+        },
+        {
+            "type": "folder",
+            "name": "app"
+        },
+        {
+            "type": "file",
+            "name": "artisan",
+            "size": 1686,
+            "hash": "f5645be808d32398cd215ef933c793d806ae56796190579dde4ca8888c584c1b"
+        },
+        {
+            "type": "folder",
+            "name": "bootstrap"
+        },
+        {
+            "type": "file",
+            "name": "composer.json",
+            "size": 2077,
+            "hash": "0741347d79dc9594e98e5fe092c2be32b334db557ad0368d00017ccecda18514"
+        },
+        {
+            "type": "file",
+            "name": "composer.lock",
+            "size": 337515,
+            "hash": "6cba3ca986a3607b79dc1aef4ce1b3f77a6e4c4a45baa116ae5014f2564c17d6"
+        },
+        {
+            "type": "folder",
+            "name": "config"
+        },
+        {
+            "type": "folder",
+            "name": "database"
+        },
+        {
+            "type": "folder",
+            "name": "db"
+        },
+        {
+            "type": "file",
+            "name": "package-lock.json",
+            "size": 107122,
+            "hash": "a1e598f9a45bea9dbb6b1257115b662144f119f120ac1c12ee86e8c25c773ca3"
+        },
+        {
+            "type": "file",
+            "name": "package.json",
+            "size": 431,
+            "hash": "4d16001bff4db6f8398e7492e48388d226396dc6577417ec920e31551dad4aa8"
+        },
+        {
+            "type": "file",
+            "name": "phpunit.xml",
+            "size": 1134,
+            "hash": "49352f47df56a7ebcd5975ebe2cfc124f195a1454b9c8824d19b33b1ca251571"
+        },
+        {
+            "type": "file",
+            "name": "postcss.config.js",
+            "size": 93,
+            "hash": "c713dcb623f3a959b28f6e7f724440660f890288c7b796d8c9ce42372ee7f36b"
+        },
+        {
+            "type": "folder",
+            "name": "public"
+        },
+        {
+            "type": "folder",
+            "name": "resources"
+        },
+        {
+            "type": "folder",
+            "name": "routes"
+        },
+        {
+            "type": "folder",
+            "name": "storage"
+        },
+        {
+            "type": "file",
+            "name": "tailwind.config.js",
+            "size": 656,
+            "hash": "c1f72d601756fd23a517a383eb2c32286f66707f5126730895548f71bc645042"
+        },
+        {
+            "type": "folder",
+            "name": "tests"
+        },
+        {
+            "type": "file",
+            "name": "vite.config.js",
+            "size": 310,
+            "hash": "330743eb5df510ca4aab279fa7241a6fe82267b38c5bf444dc311f7a22fa9c61"
+        },
+        {
+            "type": "folder",
+            "name": "app/Actions"
+        },
+        {
+            "type": "folder",
+            "name": "app/Console"
+        },
+        {
+            "type": "folder",
+            "name": "app/Exceptions"
+        },
+        {
+            "type": "folder",
+            "name": "app/Helpers"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http"
+        },
+        {
+            "type": "folder",
+            "name": "app/Models"
+        },
+        {
+            "type": "folder",
+            "name": "app/Providers"
+        },
+        {
+            "type": "folder",
+            "name": "app/View"
+        },
+        {
+            "type": "file",
+            "name": "bootstrap/app.php",
+            "size": 1620,
+            "hash": "e346d041676171a900406bba87f0658b6d3aebef79bed7e7081213e7ac3c7951"
+        },
+        {
+            "type": "folder",
+            "name": "bootstrap/cache"
+        },
+        {
+            "type": "file",
+            "name": "config/app.php",
+            "size": 6571,
+            "hash": "2ed99ed134bec8e350ed796a12c1b68ee3689175e675802d86370779589938e8"
+        },
+        {
+            "type": "file",
+            "name": "config/auth.php",
+            "size": 3897,
+            "hash": "a12205af895da53dd472f0a55a2e4a51adc979c616cf9d9c09cb7ae9b8bdabf9"
+        },
+        {
+            "type": "file",
+            "name": "config/broadcasting.php",
+            "size": 2147,
+            "hash": "d27413cc5203b58d5458541e9cf0573036a358584ebe4a06424ad05eef4f81ce"
+        },
+        {
+            "type": "file",
+            "name": "config/cache.php",
+            "size": 3337,
+            "hash": "51714aa452a89464d270b1f7afe570876423a792d83c304e682a8b78cd134df6"
+        },
+        {
+            "type": "file",
+            "name": "config/cors.php",
+            "size": 846,
+            "hash": "7a1b9af42b73b20126219eca484ea7eb02c25a5d179eab1ac00251779d808c49"
+        },
+        {
+            "type": "file",
+            "name": "config/database.php",
+            "size": 5289,
+            "hash": "fb2684d2c3fc7e4359342a49629c08c2293ff2b6a6e55faa8368e81af13374d5"
+        },
+        {
+            "type": "file",
+            "name": "config/filesystems.php",
+            "size": 2370,
+            "hash": "16c11e34d3544712e925282c70b6c3864dc4e6ca1dda9edeaaf4154a47c0f1bb"
+        },
+        {
+            "type": "file",
+            "name": "config/fortify.php",
+            "size": 5377,
+            "hash": "f0835b890b370594272959af87868cbb279758d6613fe3e409b676e379ff4928"
+        },
+        {
+            "type": "file",
+            "name": "config/hashing.php",
+            "size": 1624,
+            "hash": "7040c9c4ca2e642bacf50a19e411d14cf438998e6c791e1f0d0176245f7688d6"
+        },
+        {
+            "type": "file",
+            "name": "config/jetstream.php",
+            "size": 2699,
+            "hash": "bd6bb440a2f363176b5f3aae13887d57f5db40deb808dbf31e81730e6059218e"
+        },
+        {
+            "type": "file",
+            "name": "config/logging.php",
+            "size": 4173,
+            "hash": "78d93d69386ab0dc2069713fd0c3c9f012d682e7f103ce0b4b59109ce077c618"
+        },
+        {
+            "type": "file",
+            "name": "config/mail.php",
+            "size": 4042,
+            "hash": "e2226a1bc7cd72287fe64929931e5720c309bd6093e0b254e37f9110853eb971"
+        },
+        {
+            "type": "file",
+            "name": "config/queue.php",
+            "size": 3447,
+            "hash": "8c6f5b82008318a67fbeee5a4bf6113b462d8fbe5d09babd79f71234f3f7089f"
+        },
+        {
+            "type": "file",
+            "name": "config/sanctum.php",
+            "size": 2963,
+            "hash": "b4c1c5ca7d2bf7d40bade82b7fc18cdff3f13d6cf5319fd521ddd2ddea2d19de"
+        },
+        {
+            "type": "file",
+            "name": "config/services.php",
+            "size": 979,
+            "hash": "76f41873f7a25f3f91bcf5e8b5fecc4655b046fdefb4ab67d6f7e7ff56e73141"
+        },
+        {
+            "type": "file",
+            "name": "config/session.php",
+            "size": 7498,
+            "hash": "edcfa950caed32f422480834fa79e3de191a60ee52b85953b7c361c1a66e81a8"
+        },
+        {
+            "type": "file",
+            "name": "config/view.php",
+            "size": 1053,
+            "hash": "31296429fea0b7bc8392bdf63c5a664524c84634cdcd8d54c51d73d762c4b2ef"
+        },
+        {
+            "type": "folder",
+            "name": "database/factories"
+        },
+        {
+            "type": "folder",
+            "name": "database/migrations"
+        },
+        {
+            "type": "folder",
+            "name": "database/seeders"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_10.sql",
+            "size": 79474,
+            "hash": "303acca4ee6c6c0ff3507c300da17a6160f01b7f43aeb6c596117c82f528d288"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_1.sql",
+            "size": 80498,
+            "hash": "f6b2b72a0d656b0aa116c8bf48db36ea5d8f3c81d3dabb312c5d67be9e88cbee"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_2.sql",
+            "size": 84957,
+            "hash": "62826acbc7055823a145d8999aae01e89086153cd5c658ebeb0e823caec6827d"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_3.sql",
+            "size": 86681,
+            "hash": "b68e55b096cd9dbed15884a98bb785296de6e61123cadcc398641e96bf0a493b"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_4.sql",
+            "size": 86731,
+            "hash": "acb36dee8f10c28c62b1fa96e149e7ad1ff94711899c2e8ee6d7104dcd570816"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_5.sql",
+            "size": 87515,
+            "hash": "103ca739c32dcb98860ab35da01bcb4b1899987d09b8034d73a440418f4e528d"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_6.sql",
+            "size": 88566,
+            "hash": "e51ac821215952dae7b6fe17d004e33944cd8516f9feba02c145a2c9077ad790"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_7.sql",
+            "size": 89043,
+            "hash": "63976f35a70d0e2b6ab4e24977b94c873126bc4d97a42f022413ecc5b2123f89"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_8.sql",
+            "size": 72716,
+            "hash": "33cfcb56066c0b871d71138765e3bda9b1c16c27bf5df6b67942a44576e52144"
+        },
+        {
+            "type": "file",
+            "name": "db/ps_pooja_bhanda_9.sql",
+            "size": 77750,
+            "hash": "04e01e4e0cb81e230bed2e7456880c08fef188c4f5daf7467be0d43c30b78620"
+        },
+        {
+            "type": "file",
+            "name": "public/.htaccess",
+            "size": 603,
+            "hash": "42493ebc7bad9b95a90363cae9d46ca9934f2d5b4177088d7a08371d5a2623c7"
+        },
+        {
+            "type": "folder",
+            "name": "public/Company Logo"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_"
+        },
+        {
+            "type": "folder",
+            "name": "public/ProductImages"
+        },
+        {
+            "type": "file",
+            "name": "public/favicon.ico",
+            "size": 0,
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "type": "folder",
+            "name": "public/images"
+        },
+        {
+            "type": "file",
+            "name": "public/index.php",
+            "size": 1710,
+            "hash": "c96ed6bbe80f9105534af4d1510dc79f0143e6843970dba7ddd4ec7d03097cab"
+        },
+        {
+            "type": "file",
+            "name": "public/robots.txt",
+            "size": 24,
+            "hash": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f"
+        },
+        {
+            "type": "folder",
+            "name": "public/scripts"
+        },
+        {
+            "type": "folder",
+            "name": "public/styles"
+        },
+        {
+            "type": "folder",
+            "name": "public/upload"
+        },
+        {
+            "type": "folder",
+            "name": "resources/css"
+        },
+        {
+            "type": "folder",
+            "name": "resources/js"
+        },
+        {
+            "type": "folder",
+            "name": "resources/markdown"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views"
+        },
+        {
+            "type": "file",
+            "name": "routes/api.php",
+            "size": 570,
+            "hash": "b9633c027cca4f770a81885d70feda57d46f98a60d36401cf5d5eb4c850aefbe"
+        },
+        {
+            "type": "file",
+            "name": "routes/channels.php",
+            "size": 558,
+            "hash": "5c776998675a7c7d3303b3cd0517e314755cd9d582c17b18238c3686b17d76ac"
+        },
+        {
+            "type": "file",
+            "name": "routes/console.php",
+            "size": 592,
+            "hash": "69ec50e361f429e7ffaf95011f9e3cab75481ad753405755580e8e89b1518b20"
+        },
+        {
+            "type": "file",
+            "name": "routes/web.php",
+            "size": 22493,
+            "hash": "e7b9a4df6ad761e05785aedd20971a95b3414bbe07e7fbe522361bea32dd7682"
+        },
+        {
+            "type": "folder",
+            "name": "storage/app"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework"
+        },
+        {
+            "type": "folder",
+            "name": "storage/logs"
+        },
+        {
+            "type": "file",
+            "name": "tests/CreatesApplication.php",
+            "size": 375,
+            "hash": "ff49d2d2197546e6730769fd4f11e1acf7169b83cdeac102af5d77c07f748898"
+        },
+        {
+            "type": "folder",
+            "name": "tests/Feature"
+        },
+        {
+            "type": "file",
+            "name": "tests/TestCase.php",
+            "size": 163,
+            "hash": "fde47044bae82a492f646384cbc1e636b93c6bf0cea7047c3631e6a26736154d"
+        },
+        {
+            "type": "folder",
+            "name": "tests/Unit"
+        },
+        {
+            "type": "folder",
+            "name": "app/Actions/Fortify"
+        },
+        {
+            "type": "folder",
+            "name": "app/Actions/Jetstream"
+        },
+        {
+            "type": "folder",
+            "name": "app/Console/Commands"
+        },
+        {
+            "type": "file",
+            "name": "app/Console/Kernel.php",
+            "size": 573,
+            "hash": "9e0488a4a187421215b8d896ec681c64da6b90527b27013a20a4dcee08fa17e1"
+        },
+        {
+            "type": "file",
+            "name": "app/Exceptions/Handler.php",
+            "size": 639,
+            "hash": "e61ed0430e8da3ead07e49e068ab42457e5c4e5e5f2973382137e5d2dd4cb377"
+        },
+        {
+            "type": "file",
+            "name": "app/Helpers/PermissionsHelper.php",
+            "size": 644,
+            "hash": "d862b6d89e7773f1973faadb00fba340923f49152007d072712b412d98217651"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http/Controllers"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Kernel.php",
+            "size": 2923,
+            "hash": "8148aa7d45608a33b6057383726f2f86ad8a21f3160c3784a20570cb332a7e3d"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http/Middleware"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Branch.php",
+            "size": 177,
+            "hash": "13f6e385b66fd9cc45efc32b29e0ee07428f331f0c1ca35d88d422c100e10ab6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Agent.php",
+            "size": 233,
+            "hash": "f81c9407dd0f8188ad7b4c5dcad45ddc8ee32710089e215b3c29d439e3e5882c"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Brand.php",
+            "size": 233,
+            "hash": "71ac8fa47b0c5b860a0c87a29b590f249432478cf969577bcf9d672f01c5b6bc"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Citie.php",
+            "size": 422,
+            "hash": "076db521769124d03eddeeb22a8e3021156bfa03fdb9acb7696c32eefe0648d7"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Color.php",
+            "size": 233,
+            "hash": "944bf8748fea65d464131ee6fb5de7781e1a782bdfce78d93ad924490cceffdf"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Customer.php",
+            "size": 534,
+            "hash": "e02c5d96de749c253037e1866ccccf2c20dae111da5acc6f6c7dd1fd57697de0"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Dash.php",
+            "size": 176,
+            "hash": "c4495a53991e000dfb9deeedff9ba3489f560225955b416d6879efa7f8e205a6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Dealer.php",
+            "size": 234,
+            "hash": "b7f64fcfecc9911be29112e46def4c30a1a22e5ed65442c5fe9933ca916f4423"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Distributor.php",
+            "size": 239,
+            "hash": "8908b3073f4d4d0cc960d866b3ec13afb390f88d33853c97f2e0fc25245ebc18"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/District.php",
+            "size": 295,
+            "hash": "651bc1a8d041efc4f838b3fd01157a2a729f5d89e01498f99ca4b80d18187304"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Expense.php",
+            "size": 645,
+            "hash": "d29ad379714b456213f4c589e0459ad9ebdacb5c813661ccfe267c13083b9ef4"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Expense_categorie.php",
+            "size": 504,
+            "hash": "3c2d3467a7972af7a157ab2baa61215af8f2dcb6f3e397363e6678e5acc9cba4"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Fruit.php",
+            "size": 1170,
+            "hash": "6996cf7df05c09b6de8e18de8aa42ffb07ce0402872de815753bda8bbc432b9f"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Hold_order.php",
+            "size": 699,
+            "hash": "8e3e7d8b5c6ce9fb6651a68724cd912bd65856d0ea5fc417fd44672a2d7cc4ab"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/FruitBasket.php",
+            "size": 685,
+            "hash": "b5c066d895397a34d46bc1b07205678ed0f2239e7b25c2364fdb08f21c1b8298"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Hold_order_item.php",
+            "size": 354,
+            "hash": "bb50ef979b9944d8dd7661f002bf80888ec97fc149fc6f7af871bb1d8b44d7e2"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Item.php",
+            "size": 1095,
+            "hash": "38f56a218aa3dd6ef64c4a93799bd8292498739d0fdd6853e05f5eca7d93eecd"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Item_categorie.php",
+            "size": 352,
+            "hash": "c63eded12d4c888ab670077053c6fa2c7c562f6da25bd57e5427295c1ed7e576"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/MobileImei.php",
+            "size": 463,
+            "hash": "71d8bbf3e45fd4f97a33ac7d669e042e233c147590ea8b23b7826cc48f26811a"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/MobileItem.php",
+            "size": 1411,
+            "hash": "e435a41c2df83b249166193becf1c65473c1e592260cbde82bb20630f5bfa75e"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/MobileOrder.php",
+            "size": 433,
+            "hash": "68e7513b42dc5bcb33bfaa873725440ac7dbb5160bf895e8431047a2e27b8d99"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Modell.php",
+            "size": 234,
+            "hash": "811e1bc5f4fe25008fc2d5c7696bb6f24d337a5998292d2e009204978bd8ac99"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Payment.php",
+            "size": 758,
+            "hash": "912aa0f288dc71a2e03eb518ab6b617887d0621527c318263853d1604aee4795"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Permission.php",
+            "size": 379,
+            "hash": "d76c3d1770f32b2cf7f0718871322258dff13b4b4feff2308ce808dcafbbc0e6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/PoojaProduct.php",
+            "size": 541,
+            "hash": "906f9180d1a261859bf3708f3e4d8afd154f4069b192348b7eb64b30c87cc4cf"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/ProductionItem.php",
+            "size": 241,
+            "hash": "243b3751c186aa0afd5e062e9e00ed5c3b9fc84b42b06db98d840b8ff992e5ad"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Province.php",
+            "size": 272,
+            "hash": "08eb127672ddd8f77b1f8460550400e8105be59b08fdd131458ff0358550148e"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/PurchaseStatus.php",
+            "size": 320,
+            "hash": "35cda05ab9c4a1a07ee979d2262b37cb0a18ec7c867ef98c2068d32da3f0ae92"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Ram.php",
+            "size": 231,
+            "hash": "faad6378c2d50b97cb89d0aeb58a95e0c92b8a2fd64b6673f6ba83ddf3796912"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Role.php",
+            "size": 491,
+            "hash": "90bb23c68cdaccdc97822376cff71824a8fc8086188f6c3f2647c722235f2353"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Roles_has_permission.php",
+            "size": 459,
+            "hash": "34c663f0c8abe47e2d390bfce24b3aefc03690547b33a71916f719ac68ba7c76"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Sale.php",
+            "size": 976,
+            "hash": "471b568b962b200d9e9cfcf724b00958833b7fed65c391a441b296fcfede95d1"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/SalesDuePayment.php",
+            "size": 340,
+            "hash": "9cb8aa7b44b42443f31106666d71305db000cfe540336c98c4be7485f25492bf"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/SalesReturnItem.php",
+            "size": 523,
+            "hash": "79e147999a019afedb9a62ac0e188ab400684574e277e2ee18f54dbdd319687b"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Sales_item.php",
+            "size": 603,
+            "hash": "7e89f9d8953ab81752951f38fabba5d389c72aed5ef4a9dbb57b29c6be5b06ef"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Sales_item_fb.php",
+            "size": 644,
+            "hash": "ea51fe541e8a6fefd97b8d983bb5d08a848c33f5f39856d04d54d2805e6010d0"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Setting.php",
+            "size": 246,
+            "hash": "5a6fca5b19dd86f5802502593acfc2eb33906272ce8c34f23c8abdbe6737b706"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/SiteSetting.php",
+            "size": 628,
+            "hash": "721bc723d66bdf3f64fcb76256d1f46bb66877dde5dc49ca619e71ab14efae1f"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Status.php",
+            "size": 333,
+            "hash": "5611daf75f4549ee887e28491d0a22ba242e73f5eaa98466ad5976560143874c"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Stock_update.php",
+            "size": 452,
+            "hash": "2ef97294342daa1e1d3e226a2a7e60c8ca22c9c8da5c12484eb777328fcb33b8"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Stock_update_fb.php",
+            "size": 497,
+            "hash": "e4b3d161065e8d606bea4f0621880bc9e906468eb9543269614a90ab43168f0a"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Storage.php",
+            "size": 235,
+            "hash": "c987433a7124d63eec231425f09b706e2370b676dd9e08fcf3c17edb34f9f747"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Supplier.php",
+            "size": 464,
+            "hash": "91721c49ddf7580bb0b300a35748e709078fb56419ada5e5356a73b23622b21c"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/User.php",
+            "size": 1857,
+            "hash": "2732807b0a8419825e2c492a0802428a610a9b1b3ec37644139991fcee25187b"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/AppServiceProvider.php",
+            "size": 1100,
+            "hash": "ed6e7cd933bd407fbb278b1640f51182113639a913b6eecd6ec7b4282240ea83"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/AuthServiceProvider.php",
+            "size": 518,
+            "hash": "5d44e4fac82838d15cbd319fdc152fc29f93945c09c2dbecf92132a18c6ab314"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/BroadcastServiceProvider.php",
+            "size": 359,
+            "hash": "1839af2f801cb9fff772430aa25aa7529b1e7937b2441555c70af4fae1541a99"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/EventServiceProvider.php",
+            "size": 884,
+            "hash": "c0f2d7d14531d8d92edbe4f1c5ed50973213cb4a119d79f8d2c1dfaf849bba78"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/JetstreamServiceProvider.php",
+            "size": 869,
+            "hash": "97757e039ac331ebf2466720b7dba79e99e0419e31d0b06e3bf9b5136f5e852f"
+        },
+        {
+            "type": "folder",
+            "name": "app/View/Components"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/FortifyServiceProvider.php",
+            "size": 1405,
+            "hash": "d2a65cdaadb50487a9b980937a113bab33a81c00704c0613a8823d8f3526d76e"
+        },
+        {
+            "type": "file",
+            "name": "database/factories/UserFactory.php",
+            "size": 1885,
+            "hash": "2d9f414256bcd4af4012dac2d95862cc227931eedf73f41920fb2145c278d4e1"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2014_10_11_000000_create_statuses_table.php",
+            "size": 576,
+            "hash": "4fa7578c370e5c78e91054aaaef7979ab961a1fcc91a926bb8818fd1b6cfd475"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2014_10_11_000001_create_roles_table.php",
+            "size": 568,
+            "hash": "3bf026c8e7fb3f0a122b36560b7b92025dbd0a5cf880d110eb69d7c8775d6d22"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2014_10_12_000000_create_users_table.php",
+            "size": 1025,
+            "hash": "aacc52a2d683e915c42c1848eb3f043e605a63d094477891124b4aa85ad753e8"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2014_10_12_100000_create_password_reset_tokens_table.php",
+            "size": 641,
+            "hash": "dca550bb71abdc837debddc9baa9e14f85dd121cd78dc811cdae07a54656252a"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2019_08_19_000000_create_failed_jobs_table.php",
+            "size": 768,
+            "hash": "1b2dc826a38de3e6cdd351fc5e0b96689440086e8027454453347036f1860ef3"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2014_10_12_200000_add_two_factor_columns_to_users_table.php",
+            "size": 1254,
+            "hash": "208111b8b3eb045b3a8dd45f91bd10ceed5c09d4c914541472b8015dc360dd36"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php",
+            "size": 856,
+            "hash": "5a9c64d94d29ec6c435625b8a4d0d3c898b9bad042b5a3ac64f11d39c2b3610f"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_132922_create_sessions_table.php",
+            "size": 788,
+            "hash": "6bb543afc49958738dd653d3f67f2cf04f14b80671a71ac4d2d5b74f6de9df02"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_165000_create_suppliers_table.php",
+            "size": 876,
+            "hash": "d86c3a05468040f604992a52fbb8975af345cd7e048636d530a9a4b0a7dc5276"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_165647_create_items_table.php",
+            "size": 1205,
+            "hash": "652e00391ed15dfe362299d73876a4d2c923549dd0c3a9104f96fe76a12d83b3"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170214_create_stock_updates_table.php",
+            "size": 812,
+            "hash": "3e93ca44c279fb017f1fed14eb7b4faaf90ae3c75421eafaeb0f82148189bdaa"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170325_create_expense_categories_table.php",
+            "size": 670,
+            "hash": "7273c76e107518768876a51dfa58cee676a66e174e3c158c733574ae0ddb3acf"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170605_create_roles_has_permissions_table.php",
+            "size": 725,
+            "hash": "6e95bbfc13b44f4191a5bac0af43809b86f2fb1e5addad1895651e9153affc22"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170516_create_permissions_table.php",
+            "size": 591,
+            "hash": "03f74d0a78d444c94b8ca45b086db44abd1d9fbc8dd7c10a2615517418bc8ab1"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170716_create_provinces_table.php",
+            "size": 664,
+            "hash": "1ae87f01878671bc5ce50df7a2c66824a89f5ab4334d655f613e53cfe3c92403"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170644_create_expenses_table.php",
+            "size": 967,
+            "hash": "f5b83210827f138b7f2be2d0aa8c3571c5c4659e931a9807e6db34bbec6d1f25"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170802_create_districts_table.php",
+            "size": 748,
+            "hash": "30999027fdbc98e760fc41ba480abe6e61a813fe03fbcff5f3b3f9c8c576d3a8"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170823_create_cities_table.php",
+            "size": 1011,
+            "hash": "9b5b0d05699bf0958dc4b09c9a16dbb0f941e7c0c267c80f7be6a3c5ae3e9b36"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170842_create_customers_table.php",
+            "size": 911,
+            "hash": "6a672a334c246e9c55373d7b099ddefde19286a70bcd12aadafffa8304918481"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_25_170905_create_settings_table.php",
+            "size": 613,
+            "hash": "eb9d6ce3520b214cc2b8b0645d745d3a87a598761de05f6c80a2e40de14ed384"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_27_181716_create_sales_table.php",
+            "size": 841,
+            "hash": "5d3458321dd68d4fe4975311bdaa48a298158247c8324c5f9b8d64fd02fa6678"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_28_181801_create_sales_items_table.php",
+            "size": 1008,
+            "hash": "4c35813d064dd971b3659520d14f50a009f4db6492d27f0bec68e42c6645fc10"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_28_181823_create_hold_orders_table.php",
+            "size": 800,
+            "hash": "df926c1e0e87b4a066d0b67cbdb336c71ad91fcfc2fb440d90b7eaa28e54ebf9"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_28_181830_create_hold_order_items_table.php",
+            "size": 968,
+            "hash": "589c864a6c4f5c7f134ac32c0b89175891db2f5ab52f16dad898e0dbd3af68a6"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_11_29_151838_create_item_categories_table.php",
+            "size": 654,
+            "hash": "590da6358f7fb6c1f142ce1ac1c0b0b3ad1e5b75f69ef249098526b5c964c255"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2024_12_09_174448_create_payments_table.php",
+            "size": 1724,
+            "hash": "3111734444cf467fdeb934bd127aad684d0a2c9cda2e1494a69635b2338d7d7e"
+        },
+        {
+            "type": "file",
+            "name": "database/seeders/DatabaseSeeder.php",
+            "size": 471,
+            "hash": "b52098a4538fd9fbf6cf2b031c6b99b119dfbbdac62c79779dc6cbf463f22534"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1736823355_1.jpeg",
+            "size": 121360,
+            "hash": "539d812a331f4a5c07420828243d6f23d8c0a37e2e78ee56db7f055a44af3891"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1737405428_logo (1).png",
+            "size": 42642,
+            "hash": "a248c9c268fc34db47c54a0bbef1042fd79ac5a9f95ac8e3dc6e33dda91f0bab"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1737441169_1.jpeg",
+            "size": 121360,
+            "hash": "539d812a331f4a5c07420828243d6f23d8c0a37e2e78ee56db7f055a44af3891"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1741950822_logdso.png",
+            "size": 370744,
+            "hash": "84bc1ccecefe731432a48f31ac58128d2506064469c5f522b75492e93749bd6e"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1741951148_logdso.png",
+            "size": 370744,
+            "hash": "84bc1ccecefe731432a48f31ac58128d2506064469c5f522b75492e93749bd6e"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1741951383_logdso.ico",
+            "size": 268350,
+            "hash": "41582b1a90c165b121e9e0b247e931aea2a4fa2a7cc4883d2a1ee297af4d7907"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1759509094_logo.png",
+            "size": 1269002,
+            "hash": "32345f0bdab75742fb35a26e59f79c552971fe5ce893f4430e8cfa363d243227"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1759509162_logo.png",
+            "size": 1269002,
+            "hash": "32345f0bdab75742fb35a26e59f79c552971fe5ce893f4430e8cfa363d243227"
+        },
+        {
+            "type": "file",
+            "name": "public/Company Logo/1759509519_logo.png",
+            "size": 1269002,
+            "hash": "32345f0bdab75742fb35a26e59f79c552971fe5ce893f4430e8cfa363d243227"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_/Laravel"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/A0P789fUfMbs5vq5xOv4.jpg",
+            "size": 432407,
+            "hash": "7b0f939f612e1b44e3a61feef974bb11ac017a1419b108d1d4d05ddbd7dcba5e"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/EJeGt3kIbrhT5Tm5SRny.jpg",
+            "size": 1268554,
+            "hash": "5fb9d1201fe477558f0befa952ec62c8694016bae3412ce2f85bd69b9a934483"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/R1OkqAeYPShNZMZ6wbhx.jpg",
+            "size": 873467,
+            "hash": "4d284078ff90387f4dd6c7278bc32c173a708ae761a61d0d87f724bed412e5ae"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/VQDs6ues4Vo8HQZZ2zKX.jpg",
+            "size": 117203,
+            "hash": "7debdefa9718517960269648385931fa851be9193101b328d54f463995b0c7f2"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/YXJShspDFKEBLcIkiBum.png",
+            "size": 135416,
+            "hash": "6c72f421902f34ea63a4bf0e35be09374c6ce22387a231da1cac537124be2374"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/dWqoWjkJdVhUei6dihjc.png",
+            "size": 135416,
+            "hash": "6c72f421902f34ea63a4bf0e35be09374c6ce22387a231da1cac537124be2374"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/keHCXtUM9HVGiLVvqfao.png",
+            "size": 135416,
+            "hash": "6c72f421902f34ea63a4bf0e35be09374c6ce22387a231da1cac537124be2374"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/qrUye0AYvfwBlk9ctUQR.jpg",
+            "size": 117203,
+            "hash": "7debdefa9718517960269648385931fa851be9193101b328d54f463995b0c7f2"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/tGo9OdHltwUPB13Pctlf.jpg",
+            "size": 1268554,
+            "hash": "5fb9d1201fe477558f0befa952ec62c8694016bae3412ce2f85bd69b9a934483"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/u3UrfKrH4ZO7RL3zs4YR.jpg",
+            "size": 736855,
+            "hash": "bc3275b91b6cb201c8ec4d8ae87173b287092b336f4d38c5dc9dc5b1270ed432"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/vn6Jtlo5itcvAUEsrS0d.jpg",
+            "size": 1268554,
+            "hash": "5fb9d1201fe477558f0befa952ec62c8694016bae3412ce2f85bd69b9a934483"
+        },
+        {
+            "type": "file",
+            "name": "public/ProductImages/wppDBIVIwfwV1c7vw5tD.jpg",
+            "size": 1268554,
+            "hash": "5fb9d1201fe477558f0befa952ec62c8694016bae3412ce2f85bd69b9a934483"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/Mobile"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/common"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/customer"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/dash"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/expenses"
+        },
+        {
+            "type": "file",
+            "name": "public/images/favicon.ico",
+            "size": 269342,
+            "hash": "526b011e50b4f1afddaadaa54942e09d075516f3d007e3f6addb30890c94e93e"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/fruit-mgmt"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/items"
+        },
+        {
+            "type": "file",
+            "name": "public/images/logo.png",
+            "size": 42642,
+            "hash": "a248c9c268fc34db47c54a0bbef1042fd79ac5a9f95ac8e3dc6e33dda91f0bab"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/main-panel"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/placeholders"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/reports"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/sales"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/settings"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/suppliers"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/users"
+        },
+        {
+            "type": "file",
+            "name": "public/scripts/add-items.js",
+            "size": 22106,
+            "hash": "9cec4ca902acfbd3cc22db42445ab3b73b8f782c38b2205fa63dbd42560b6387"
+        },
+        {
+            "type": "file",
+            "name": "public/scripts/common.js",
+            "size": 4831,
+            "hash": "2ccf9e0a1b4c4ea74ac2d5c71bf2ed62d9b9d0ca01a0d3c67345321f40c3aabe"
+        },
+        {
+            "type": "file",
+            "name": "public/scripts/view-items.js",
+            "size": 11734,
+            "hash": "48f9ff102653c1780d32b879ae0ed6100f1b4b9339635ef14bf1b0617e07a26d"
+        },
+        {
+            "type": "file",
+            "name": "public/styles/common.css",
+            "size": 2593,
+            "hash": "8c0cf53fc49c32ff4aac3403acb0eb104ae092826240989079c150f355ceb750"
+        },
+        {
+            "type": "folder",
+            "name": "public/upload/fruits"
+        },
+        {
+            "type": "folder",
+            "name": "public/upload/production"
+        },
+        {
+            "type": "folder",
+            "name": "public/upload/products"
+        },
+        {
+            "type": "file",
+            "name": "resources/css/app.css",
+            "size": 93,
+            "hash": "2b573e48116e2ec872d46bf552630aac64e6794662e11a4dbd57cc8443da1c9b"
+        },
+        {
+            "type": "file",
+            "name": "resources/js/bootstrap.js",
+            "size": 1248,
+            "hash": "326ba857c524b23ca3b95a34cf26e9ad2e9c9a9e7605b3bb163d96b2e2b7b2aa"
+        },
+        {
+            "type": "file",
+            "name": "resources/js/app.js",
+            "size": 22,
+            "hash": "cf6dab196c721f6911ff99cc4f910897f978599a2d289971a316a5fc33091f94"
+        },
+        {
+            "type": "file",
+            "name": "resources/markdown/policy.md",
+            "size": 84,
+            "hash": "c6b01d17a747ad97fd7b395244280a36b622766338ffb62027d46b98ce6300db"
+        },
+        {
+            "type": "file",
+            "name": "resources/markdown/terms.md",
+            "size": 88,
+            "hash": "81211de3b5f420e46e9cfb1b3dc120c68a712543c4559b7f890fdae3c88abf53"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/api"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/_message.blade.php",
+            "size": 918,
+            "hash": "e9dc53b024f6c81a129e3a52fb699aecd9dddf7e7357f6e2e0170b72092d8884"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/auth"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/branch-mgmt"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/components"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/customers"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/dash"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/dashboard.blade.php",
+            "size": 439,
+            "hash": "1375ea1b5abb0b2038b3c8bdcd57d8f7e1c568d8590bcd046e26569f32f38393"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/expenses"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/emails"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/fruit-mgmt"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/item"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/layouts"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/main_panel.blade.php",
+            "size": 18898,
+            "hash": "7d001e05e91960f170b05e84d774e71793f489bab804d098d52b2e1d2762f4f8"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/mobile"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/navigation-menu.blade.php",
+            "size": 11718,
+            "hash": "0fb74be6a4bf108c24da3149421bb42769f19039e51f62bb6b1987444ec8b801"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/policy.blade.php",
+            "size": 417,
+            "hash": "607fa623c5ac9eb62a68ab7b562243d297af74ae191bdbd4e86296a3e5f1b97f"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/pooja-mgmt"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/production"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/profile"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/reports"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/sales"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/settings"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/stock"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/suppliers"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/terms.blade.php",
+            "size": 416,
+            "hash": "4d884ee91a5c500072392458ef6d1b3849daf84b82d76446b1286bed2ebabd0e"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/users"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/vendor"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/welcome.blade.php",
+            "size": 1320,
+            "hash": "1f6dfcb3a27990caea69646dd75f9d6a052ed485410c79d818272d7a993b682e"
+        },
+        {
+            "type": "folder",
+            "name": "storage/app/public"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/cache"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/sessions"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/testing"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/views"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/ApiTokenPermissionsTest.php",
+            "size": 1369,
+            "hash": "301d81e22a14419b7dce865ed954d7ddc037cafa502c797bff4de2682f52bcb3"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/AuthenticationTest.php",
+            "size": 1057,
+            "hash": "99686d2caf556531594937cfa9ee8e8fdc22d2d7575a1b8f49b8eca6a416b4ab"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/BrowserSessionsTest.php",
+            "size": 624,
+            "hash": "99be33fb29b0970950ec1a5d7f02fc0d15dab6a0e29308b4bba1dcfc8242666a"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/CreateApiTokenTest.php",
+            "size": 1165,
+            "hash": "8054c5d865807512914fc23a6d3dfba8def03ea7ff50a60f5908f37c46d09207"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/DeleteAccountTest.php",
+            "size": 1286,
+            "hash": "7eb56d9020a88fec9806a6f077d4b1d5dabb55f2eb3ce79db5c243667c0aba75"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/EmailVerificationTest.php",
+            "size": 2167,
+            "hash": "88417133799d771ffc571ab914dab649ac3492186a43f3ead6756d9703571ed4"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/DeleteApiTokenTest.php",
+            "size": 988,
+            "hash": "2e444d6e8f49fcfef068dad86fc8159d1bbc048fa878c8644cb9c9544416bf92"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/ExampleTest.php",
+            "size": 359,
+            "hash": "aaa4a192fb4aa96d4e81eda06a29968da3d9a73b71026b87a67297e66dd985b8"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/PasswordConfirmationTest.php",
+            "size": 1112,
+            "hash": "40cee5d365f2c6f44ea27dd5ee1b318b464a92b03ac425df3c35df8ab3886320"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/PasswordResetTest.php",
+            "size": 2658,
+            "hash": "14938acc93028cafeab263483343a8011b87d693e444e010cae6238ff46bed36"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/ProfileInformationTest.php",
+            "size": 1123,
+            "hash": "b8c3eb7f1a0476c6cebe581bc3efe9da9bd65c17501aa94ea13c4117f679f1f7"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/RegistrationTest.php",
+            "size": 1539,
+            "hash": "c76ccb8c811d9345593d3b7680d0016546c7147ca896f644cfaeddfb10bdcafa"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/TwoFactorAuthenticationSettingsTest.php",
+            "size": 2431,
+            "hash": "f814ca00f49a4d80affbf72d9037cec1ebe43402efc7571b7ca32ac7c689af70"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/UpdatePasswordTest.php",
+            "size": 1922,
+            "hash": "4b8ab35ea322963c0ba65802145fbd3f2a77c41ad5b6541dcbdeafc65d4cb06e"
+        },
+        {
+            "type": "file",
+            "name": "tests/Unit/ExampleTest.php",
+            "size": 243,
+            "hash": "ffacae5c1a2a44c809420af5b3b404910da1b12167d58764dac6d10b8ba8cfaf"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/RouteServiceProvider.php",
+            "size": 1106,
+            "hash": "57775afc60bc2e926b4c08476a0b611dfac194fac15636c7cbe91927702b1bfa"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Fortify/CreateNewUser.php",
+            "size": 1012,
+            "hash": "de57e52100d4f356a8d98c9e5c56a7c93bcba0e20f8e9b782a2d5574e7249347"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Fortify/PasswordValidationRules.php",
+            "size": 415,
+            "hash": "caff154d31bd88353103600fde15591d2134ef515be3299549fe1d1fe1ea0003"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Fortify/ResetUserPassword.php",
+            "size": 693,
+            "hash": "6ce42b4d4325c431fbc32d89f3584b432aaccf8f1d63258262544a0f3f152fc3"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Fortify/UpdateUserPassword.php",
+            "size": 924,
+            "hash": "057624e208f36627246383521e90bb720f9972ca6716b0fd56c4aa7c0b86d4a1"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Fortify/UpdateUserProfileInformation.php",
+            "size": 1703,
+            "hash": "5e8f2106fd60fad3b13068b4e1ddfadf4e7553eaf2aab44d5c3a8453ea87b90c"
+        },
+        {
+            "type": "file",
+            "name": "app/Actions/Jetstream/DeleteUser.php",
+            "size": 358,
+            "hash": "68a3f3e3779e483ad4e880eff8ff2b1591e02bbdbdee5fa92ad9343ade11911d"
+        },
+        {
+            "type": "file",
+            "name": "app/Console/Commands/CheckRouteNames.php",
+            "size": 2496,
+            "hash": "ae415d8753441ebe9beb8395c967f559c2c0fa9a3beff57e12fcb7fdb053deeb"
+        },
+        {
+            "type": "file",
+            "name": "app/Console/Commands/CheckRoutes.php",
+            "size": 2684,
+            "hash": "80e62760cb333ac8b024e861f21362fe7ea0a740a0d32cfaa3871ef0f6f4d873"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/AuthController.php",
+            "size": 2282,
+            "hash": "bbc5b3427262e06c69cea1f1dad53b12a045f161f9b7abe2e8410c7d462a6f0a"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/BranchController.php",
+            "size": 1434,
+            "hash": "9e38f86d6bc1c279bf4ec73fcf9beb2e529b9a0edaa2d1233667ac2d78187266"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/BrandController.php",
+            "size": 4834,
+            "hash": "b094805ea2037629e3703602e52c52b6c77b985e492ef6d79205ea9921654941"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CategoryController.php",
+            "size": 4550,
+            "hash": "093ffe38c5e42a1c9cc3c839a5a62bc565e6b40acd068d746559284a2daa3111"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/Controller.php",
+            "size": 299,
+            "hash": "663e9f40be59adb09c7acd871da814b78216e79120f10375da0a31a6cef968eb"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CustomerController.php",
+            "size": 11656,
+            "hash": "a084deb956f8a50cb782c0145683b4d61012d0e1a7f2e84e02024e3a92bf3234"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/DashController.php",
+            "size": 474,
+            "hash": "ac0b2eb598cb062e5a852159c70758adddd2b5b8fffa9b5ff42bea4d615aaf76"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/DashboardController.php",
+            "size": 3712,
+            "hash": "7b4aa3c8af4f7830213b426196db46191be5a985f6acaaa75ee41dbf8d5b7174"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ExpensesController.php",
+            "size": 6628,
+            "hash": "07f26493345a784897fd6cd426269a4bc1c4ff07289bb624c1c43412c2e058c4"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/FruitMgmtController.php",
+            "size": 9359,
+            "hash": "49ed2d4452cf6f4c4d527f03334fadb6750882b2172336399f08be0d5fd73bdc"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/GenarateQRController.php",
+            "size": 1859,
+            "hash": "d10a3b352dea60b4618751aa4e5f76a9bb362e3d435839ce83bbc63b11f70b9a"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/HoldOrderController.php",
+            "size": 2413,
+            "hash": "c228437f427cedb6f28f9958cf90667cac7f15c232c9642a0817a68cb325b525"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ItemController.php",
+            "size": 9199,
+            "hash": "eee7d774d5e159b89b25d1518b6c83526a72124c5d17f5ed966ad2225fba2d5f"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/MobileController.php",
+            "size": 3773,
+            "hash": "c9b08cf70e252fdff831d6ac94bf42af02133c2bf67e7957fa341ce70c1ec81e"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/MobileImeiController.php",
+            "size": 1751,
+            "hash": "be5faff5f4f307a95fc3befdf2d2f23d421d3d284f7925d6e36f8f6f82b3bc9e"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/MobileItemController.php",
+            "size": 6994,
+            "hash": "7b2160739830374adc7562fb188220e2fb10d3de80dfbff76cc3c8631edd715a"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/MobileOrderController.php",
+            "size": 1368,
+            "hash": "05e2d34ce0855a097fb52f9003c0f42188b060d82411bf06d4da996be031665e"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/PaymentController.php",
+            "size": 14177,
+            "hash": "c786f8f2823d2638dc278212f4d4ffd12dbd3cb21fb583e21f948cf6827eacb1"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/PoojaMgmtController.php",
+            "size": 6117,
+            "hash": "5ad5094bed878f818dbf43d92559df566313dca98215e7ba84f208b8e1e5e507"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ProductionController.php",
+            "size": 2906,
+            "hash": "2c641ccbbcdd5eb2a58cc621d439b6a28662590a255a7ea5571a78048d9251c1"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ReportsController.php",
+            "size": 7820,
+            "hash": "2ab6c400ca8a8077615ea10c9b26abf3a57c5cca6933276da914516ceae65518"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SalesController.php",
+            "size": 11572,
+            "hash": "81ea6f7d7326138e16b549520f15369bc50865010096dbab6c13d51caae5f3df"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SettingsController.php",
+            "size": 3847,
+            "hash": "0fec073cfaef39b5e3eafa205dd0434a7cec09933b927ee1020cbb73620dbc11"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SiteSettingsController.php",
+            "size": 4078,
+            "hash": "a2ef75a8331ee1400790b5c7ed6f1ef918d8937683d23e9a7d921ea20b727940"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/StockController.php",
+            "size": 8919,
+            "hash": "ff721ba61aa4e12df9c896887afa944f108e163917fcb5b3a29982d2ec350e5f"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SuppliersController.php",
+            "size": 7154,
+            "hash": "59e18675ac5731e2b216edcbad4071e207b6f96f8a0838b8ab05b73bca31abc6"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SystemController.php",
+            "size": 394,
+            "hash": "7f48f763954043003fde6f22aa424f12f1554d3c7592610a84dbf767a2ebbd6c"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/UsersController.php",
+            "size": 10879,
+            "hash": "56bb23c40bc90f2f4ea7f19e631c5068d58c73ccb950abf6ad5821f47b90903d"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/Authenticate.php",
+            "size": 409,
+            "hash": "c69d845968ffde805f6a18a062a42023ee921f990a0f41ff61bdd23de24f3394"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/CheckPermission.php",
+            "size": 1346,
+            "hash": "9d0034821931c6e246d571d822f0df5bd1dcc34cc8cc1c183d4d869183a5b601"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/EncryptCookies.php",
+            "size": 307,
+            "hash": "958e86e38afd4321b443b8c4aaef17fc956bbac93410d54af2f74213c52e9b87"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/PreventRequestsDuringMaintenance.php",
+            "size": 366,
+            "hash": "63a907517beed52be7dad5dbda73e9ecd504b1cece86a80c007526998e146974"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/RedirectIfAuthenticated.php",
+            "size": 760,
+            "hash": "8875f7d265d5222ef41ca7f401908fd600e5d831f5694e322e6ddd607a1968bb"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/TrimStrings.php",
+            "size": 381,
+            "hash": "107bf2dc8b970b2956548ab63221b350587f1fb94792f786f047723da5e2c615"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/TrustHosts.php",
+            "size": 379,
+            "hash": "899cfaccd4420dfa7c15c0e650e22e5397bdc699344576518b8f972be45b17dc"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/TrustProxies.php",
+            "size": 649,
+            "hash": "9ba084335e120f472f21ced3e062e07dca6333e8ba91029e44dfec485f9c6485"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/ValidateSignature.php",
+            "size": 460,
+            "hash": "b63174bf5ac6fbb47dc97cc29e243d68500c27fa1845961a789df1587b8a35d4"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/VerifyCsrfToken.php",
+            "size": 406,
+            "hash": "a8e27edfa4ae32897fd77abf09bfc2de946e391689c1b28b45ca133eaa762c0e"
+        },
+        {
+            "type": "file",
+            "name": "app/View/Components/AppLayout.php",
+            "size": 296,
+            "hash": "c57c4ac36e5603ca09b66674a3a01b427528948ecf1f7a93d06d52818d9319b5"
+        },
+        {
+            "type": "file",
+            "name": "app/View/Components/GuestLayout.php",
+            "size": 300,
+            "hash": "35663740cd39dc5f726b24e402babb41d0af62e09567c0e717235586fa3d9f80"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_/Laravel/1_silicon_radon"
+        },
+        {
+            "type": "file",
+            "name": "public/images/Mobile/mobile-phone.svg",
+            "size": 938,
+            "hash": "5b371ce822b1aaea70ec705fa9a9bd5b9932f82db7c2399556588be945701dcc"
+        },
+        {
+            "type": "file",
+            "name": "public/images/common/go-back.png",
+            "size": 484,
+            "hash": "760c79fc7c1ea2dd6e3c8eb8cc8d3fddaa0db2838fa6da7eed8784c3d2500ca0"
+        },
+        {
+            "type": "file",
+            "name": "public/images/common/go-to-main.png",
+            "size": 592,
+            "hash": "98ab905fb4ed175ff3b4d77b8a01c3ee1aad85d2d50dbe904c8e477ac4735255"
+        },
+        {
+            "type": "file",
+            "name": "public/images/common/logout.png",
+            "size": 374,
+            "hash": "a63a9f61d84936e3f1a61ed5a5be3e29ea38d8775ce0b1ecdf0d12e32f4ebd5b"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/addNewCustomer.png",
+            "size": 15168,
+            "hash": "1d083a2851ae77ea705388f42791e683f6c1fac58412c88bfee49b54fa548501"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/add_cus.png",
+            "size": 804,
+            "hash": "01a0b958470e34373d618ff8f2ca7a736c5b1ffc13da46c197bf2c7a409a4de5"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/cus_list.png",
+            "size": 687,
+            "hash": "40fd20549df73463c4734a1ad98b6b361e8f52b9823520750fe518669f2b808e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/customerList.png",
+            "size": 9696,
+            "hash": "df5b1577b5155e3b3139f740999169ecb087dad4edb2f54b8b2e342125a27ffa"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/imp_cus.png",
+            "size": 790,
+            "hash": "2cf149fa635d937e5259bc7d7af7040a9cbe5e84da819c3dae145363b1b13d54"
+        },
+        {
+            "type": "file",
+            "name": "public/images/customer/importCustomer.png",
+            "size": 15001,
+            "hash": "66fcf09fe8f94af9169977e1685245833d2aba16a57d85101b14f74538e59fc7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/customer.png",
+            "size": 2886,
+            "hash": "ff63f87fb31a9654cacf6d0aeb3b12010ddd083ac042769e46213139ff80a092"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/ea.png",
+            "size": 1424,
+            "hash": "74e1f004012cb25df9ce3136b782b69b04fed4fde1fa2474b0d06cb53deb424a"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/invoice.png",
+            "size": 1910,
+            "hash": "f452391aef87d0dd12b38ebda50762087a1122a686d8ae6cb4dcf7abf29be5c9"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/pd.png",
+            "size": 374,
+            "hash": "74ddd138f6e6d23f6d2ec6ba714b1ed3976622b25cdd45d49c94225b61bce3b9"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/purchases.png",
+            "size": 906,
+            "hash": "c0764a531c1225f2e419aa8c163530a740ada3e2ac77a9373fc22b2d44ff23e0"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/sa.png",
+            "size": 930,
+            "hash": "b2809a13575d966ef7bdd57fd34795b9d457cd998615d499b88d84a546020b2a"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/sd.png",
+            "size": 831,
+            "hash": "b6cc88dbd0ee6ff5af2631fdbce437bcd04868167aeff4e4fb0b1202204ce158"
+        },
+        {
+            "type": "file",
+            "name": "public/images/dash/supplier.png",
+            "size": 1853,
+            "hash": "4742bf5533e538124632cf14d1f34e6582e591e0b454d98fb5c540d18aa60742"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/ExpenseList.png",
+            "size": 14925,
+            "hash": "982378da778a369313b795f5a0c6d3ca9bc82eabf81f57d2d464440bad6a8cff"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/Expenses CategoryList.png",
+            "size": 13709,
+            "hash": "32403561dff645be9b8ce43909606a46a82b3223c0be9f79609e74a7e7f0d3b7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/addNewExoenseCategory.png",
+            "size": 18034,
+            "hash": "d3585822482defbd97c7d22797a0f55c0c3a86f7c96e237a92ae5af8f47aef23"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/addNewExpense.png",
+            "size": 13474,
+            "hash": "6b1c2d80fa4efc73890cb22c3abff6c23202840c1ba60168739c1ff910e4a23d"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/add_exp.png",
+            "size": 1898,
+            "hash": "30e7718cf05691fa28772ba1a2cfae95b6fd0051fc76409e5321d656812adfa8"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/add_exp_cat.png",
+            "size": 503,
+            "hash": "8073870ba8dd55a7bc7078c353eb2725fef10cfbd14fb504413c297c22e9f45a"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/exp_cat.png",
+            "size": 203,
+            "hash": "77488e22efe09f31c6f44536decc1a3d514ef299109749a67f6f2fba2a4ad802"
+        },
+        {
+            "type": "file",
+            "name": "public/images/expenses/exp_list.png",
+            "size": 1206,
+            "hash": "04ca590e1c5b104a7fabe771e4c62b668a3a588c6cb75ea7572a1f3fd87ae471"
+        },
+        {
+            "type": "file",
+            "name": "public/images/fruit-mgmt/icon.png",
+            "size": 20310,
+            "hash": "5c2efa65b02dfde79a3dc0afb15b8e4ff61df0324cf503c94d50471b12f64251"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/AddNewCategory.png",
+            "size": 13119,
+            "hash": "716368365b105bf876b086c7760522c2a19289d98b64eb08e473d01cff5fa6d2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/CategoryList.png",
+            "size": 9963,
+            "hash": "ec4765e5b26bb2321b8b055a57424af50081270138fcb19a21522ead956600a7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/addNewItem.png",
+            "size": 11497,
+            "hash": "d40025c17dd2de5f875302dfa0f001af99ee1e8304963d2b3308c33cbd807a3c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/add_cat.png",
+            "size": 486,
+            "hash": "72dec47c76794cbfd81d9f8663e15482e512dc6e5a8c4d061c2764b2623129bf"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/add_col.png",
+            "size": 1096,
+            "hash": "395887702f1cbb13ce23696ea00f6831aeea711bd7fe184f6dac8e4e78cfa4dc"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/add_item.png",
+            "size": 867,
+            "hash": "1bd754490cbaac1e79162aa6b3b48d5441ae08e6f4f68e32230c19c156be4ecd"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/add_size.png",
+            "size": 682,
+            "hash": "7c6801b9bde12388c4301454d8e07e9da626b51c53026ed1d976ef4a6df844e8"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/cat_list.png",
+            "size": 203,
+            "hash": "77488e22efe09f31c6f44536decc1a3d514ef299109749a67f6f2fba2a4ad802"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/color_list.png",
+            "size": 568,
+            "hash": "6624bf35a24c01f195d8ed9999264917949c6811e4657ff331738bc0d6cf23a7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/import.png",
+            "size": 980,
+            "hash": "c47c0b784c38e79b9a877f8592ab534a0d688c3f869d56bf075f96a77cee0e6e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/importItems.png",
+            "size": 14107,
+            "hash": "e7f99857dba377c8e1429ba63078cc23e63309cb98a0444d76a9644aef0cfa80"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/itemList.png",
+            "size": 13640,
+            "hash": "5ff8a0ac01defd32e542632ae479e097cf23262cf2d82fc493d48521c2bd03f7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/item_list.png",
+            "size": 499,
+            "hash": "cea450918a236a61878eca58ca29b89979b7fbf52987a61b4dc81ae2a268d554"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/labels.png",
+            "size": 889,
+            "hash": "6806b60bf65144ddd69735eacf1825453bd48ca51c251f6827d6f444475355f9"
+        },
+        {
+            "type": "file",
+            "name": "public/images/items/size_list.png",
+            "size": 465,
+            "hash": "0372f1398ebe69bc14dd799cec77755661b32cc9d1596142444a6b634caadc7c"
+        },
+        {
+            "type": "folder",
+            "name": "public/images/main-panel/btn-icons"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/mp-bg.jpg",
+            "size": 25801,
+            "hash": "1013272b1e6ad5fbc106f63922f2dd5a3dab7a857f47101eb68a3f6a77f33d6c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/placeholders/sample-fruit-basket.png",
+            "size": 79326,
+            "hash": "8fd5cc06c355c6fbea74ed1d2e3472a5208845d0433ee1f0b70a780c95c8dc8d"
+        },
+        {
+            "type": "file",
+            "name": "public/images/placeholders/thumb.svg",
+            "size": 790,
+            "hash": "db7436017839a3a7162d8883d91b6ebd034f1127a21c0a89e40b1e52a841b9a2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/reports/ExpenseReport.png",
+            "size": 19771,
+            "hash": "891aa821651ec8cbe7f646a0056029ecf134b49f88e98897940a239ae494d9e2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/reports/ItemStockReport.png",
+            "size": 15317,
+            "hash": "25caedcecf8abc64ac218de4a9501bafb0fc0dacc41d732e61a83a5882da90cf"
+        },
+        {
+            "type": "file",
+            "name": "public/images/reports/itemReport.png",
+            "size": 10499,
+            "hash": "0ca48f7369a5a6e375e4066fb54e60d04ed3da76a112f1b77dac7f98da59b6b4"
+        },
+        {
+            "type": "file",
+            "name": "public/images/reports/salesReport.png",
+            "size": 13408,
+            "hash": "426c110769df8bed6753014098c951ef3f40481dc312c75a0f34fb642ef08bab"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/billing.png",
+            "size": 816,
+            "hash": "a4545d4213e485b1ee171223b55766f5353940ffecffb364a452417e4d6656bb"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/invoice.png",
+            "size": 1950,
+            "hash": "422a4afb6bdb65b25b9b3cd616ab89a9a72b885ffd1c9b4e0ace85936ccd389e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/invoice1.png",
+            "size": 1910,
+            "hash": "f452391aef87d0dd12b38ebda50762087a1122a686d8ae6cb4dcf7abf29be5c9"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/purchases.png",
+            "size": 906,
+            "hash": "c0764a531c1225f2e419aa8c163530a740ada3e2ac77a9373fc22b2d44ff23e0"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/returnLiistView.png",
+            "size": 14796,
+            "hash": "d63848080308a9ca6f1483e1e12c201a8a0ad99a73e249d617af6ff6ff044dfe"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/salesItemList.png",
+            "size": 14281,
+            "hash": "852374b36658f4d4c554fb110d8329da96cd9731b6cac7b837d1313e33056ea6"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/salesReturnList.png",
+            "size": 16517,
+            "hash": "a7862b727510a324e78150c922674e67c0db9a8e5b1d8b74e57701ad5c1c4034"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/sales_ret.png",
+            "size": 531,
+            "hash": "3522922592cf300b47eb84fe2e27829bbfea411008670aa75e36391c06163222"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/sales_ret_list.png",
+            "size": 301,
+            "hash": "19411b61e90da48c173be5543ac39ba8fa665d9378702404cf237521cc6ef6e7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/supplier.png",
+            "size": 1853,
+            "hash": "4742bf5533e538124632cf14d1f34e6582e591e0b454d98fb5c540d18aa60742"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sales/sales_items.png",
+            "size": 499,
+            "hash": "cea450918a236a61878eca58ca29b89979b7fbf52987a61b4dc81ae2a268d554"
+        },
+        {
+            "type": "file",
+            "name": "public/images/settings/changePass.png",
+            "size": 1133,
+            "hash": "e820e6fff932e59aeb9ecfd8347a8bf4b89a68e4bcec417731447496cb08bfdc"
+        },
+        {
+            "type": "file",
+            "name": "public/images/settings/changePassword.png",
+            "size": 14620,
+            "hash": "25b87132f6acd698d888e6cbee9d6b42a12e0ff19bc290da7d3226ac0ad0a627"
+        },
+        {
+            "type": "file",
+            "name": "public/images/settings/changeSite.png",
+            "size": 16351,
+            "hash": "2f73d09710c8dd854af4283c58a793c1a3ccbcbd308ea53497566a2c63110394"
+        },
+        {
+            "type": "file",
+            "name": "public/images/settings/siteSettings.png",
+            "size": 13391,
+            "hash": "832871bace7c50829a2bcc4ae3270ae20957edfd55dd4468539e66636a3a5060"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/addNewSuppliers.png",
+            "size": 15773,
+            "hash": "3a0d0969dc25fe9b70bf2abd54a0dffa3f6b5d2692caaa44a12347e353ee57e0"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/add_sup.png",
+            "size": 786,
+            "hash": "b8ba5c302bf5d38e9732143de42e906a413d2da1d4dd7b585117547c7ceeea87"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/imp_sup.png",
+            "size": 790,
+            "hash": "2cf149fa635d937e5259bc7d7af7040a9cbe5e84da819c3dae145363b1b13d54"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/importSuppliers.png",
+            "size": 16131,
+            "hash": "91871baf3897687081c120566a345725a39e26ec05158d02b3b6b765e02c6ab4"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/sup_list.png",
+            "size": 687,
+            "hash": "40fd20549df73463c4734a1ad98b6b361e8f52b9823520750fe518669f2b808e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/suppliers/supplier List.png",
+            "size": 17912,
+            "hash": "9283f1767427b0a936ac7fd92116a1870793b9949429b5d4ed2363956ece434f"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/addNewPermission.png",
+            "size": 11736,
+            "hash": "28b3ebd6965a8d168841950f75033747e6e8dca51128a3b01dffee9dec38a3dd"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/addNewRole.png",
+            "size": 14732,
+            "hash": "83b1eaa3cc836db54b133806413c83ce7d87f35367d7189c82d1853cc003080e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/addNewUser.png",
+            "size": 13469,
+            "hash": "bfc9359f59d978908a1ab57fbc6fb399acf618be5517874b2897c5e54cbb0c4c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/output-onlinepngtools.png",
+            "size": 13341,
+            "hash": "9146a5bb9212cece2bcae4f2e3b5ffd4ad5dd32c762333a2777f97659a6c0104"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/permissionList.png",
+            "size": 13341,
+            "hash": "9146a5bb9212cece2bcae4f2e3b5ffd4ad5dd32c762333a2777f97659a6c0104"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/roleList.png",
+            "size": 13361,
+            "hash": "c0c03b481d9519a7f78b452ce1b1b5181a6d40da35194b135b1e903d84fda1be"
+        },
+        {
+            "type": "file",
+            "name": "public/images/users/userList.png",
+            "size": 10318,
+            "hash": "83da68f0cdfba1d828f56062517c154c694bc1bc4f202f6318f587a34afdb2eb"
+        },
+        {
+            "type": "file",
+            "name": "public/upload/fruits/1759599192_download.jpeg",
+            "size": 4727,
+            "hash": "73698dc236d1b2ea3aa92c968eef17087628821b94e2454248a81bdf5c07ba9f"
+        },
+        {
+            "type": "file",
+            "name": "public/upload/fruits/1759599314_download (1).jpeg",
+            "size": 4905,
+            "hash": "65585262a4515b080ba6c41d46b78b19aa27f0807ec2b36dd3e3140c7b09614e"
+        },
+        {
+            "type": "file",
+            "name": "public/upload/production/1759742963_images.png",
+            "size": 1216,
+            "hash": "ff34f2c430dd63a3f1b6b482fc17ef4868ebedbc8556e3cc1886d8c5468013f0"
+        },
+        {
+            "type": "file",
+            "name": "public/upload/products/1759742835_download.jpeg",
+            "size": 10703,
+            "hash": "252aca9c5d21c64c356a7655db3360aa160da2c7d586533aaa585fbbee045afb"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/api/api-token-manager.blade.php",
+            "size": 6964,
+            "hash": "684cc36813847b5d0734d6fc0173ec47b348ee9336558027287dd380dabb7834"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/api/index.blade.php",
+            "size": 338,
+            "hash": "01601eb4d035a6fe73e1e145610c9fb0f23be1d94ff9361f2489b1c80f0e3e57"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/confirm-password.blade.php",
+            "size": 949,
+            "hash": "51b061b73b0a6a17f41466d97999fc08af4bd9a832899ca49e00eaa9833b8f07"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/forgot-password.blade.php",
+            "size": 1216,
+            "hash": "c60f727a777480021c15882b3cdf1809afe0cf0d9a251cfa351627e6c9bb2f03"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/login.blade.php",
+            "size": 6229,
+            "hash": "d9b29db8366a1c5773f19e072ed60f058b9b0005feb7d87e78b18ff6ce15d9ce"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/register.blade.php",
+            "size": 3055,
+            "hash": "b15a81668c421b4c757da9784c52f140c6f83b096e9e1867b45bbd82e1c5650f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/two-factor-challenge.blade.php",
+            "size": 2741,
+            "hash": "d8cdcca5978d7fd444114207d57676523ac520da160a09a29016bde760d8229c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/reset-password.blade.php",
+            "size": 1460,
+            "hash": "0019d83a65bbfac9f3c40331f46bc41f3b6910fc473acc09686b74752c5754c1"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/verify-email.blade.php",
+            "size": 1853,
+            "hash": "9c0d888ba2ac33be7ff66e4135bdcc675dfcec6a454c7445e611252e4e57fc50"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/branch-mgmt/branch-mgmt.blade.php",
+            "size": 5948,
+            "hash": "8d340b2efda121c7448bcc1884927324d28d5039ed938c0c5877c5f6aa23aa87"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/branch-mgmt/edit-branch.blade.php",
+            "size": 3628,
+            "hash": "ed3b9f5b3502e01d0df097fa1833504fc82195e5d9888a34b5c2952ecca6b54c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/action-message.blade.php",
+            "size": 451,
+            "hash": "ee2ef6d5183285b12b113186c77cbd26db42478b0d335140682ef1a538e56a3b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/action-section.blade.php",
+            "size": 413,
+            "hash": "d812097443f1fe5dbdddd0c2bccac7860c8a7bd0171a7da70f8dc45508ccc1d4"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/application-logo.blade.php",
+            "size": 3382,
+            "hash": "24261c6c68b9d5daa444ae9f9ad75339264697a442b13754aff1d03c1066b27a"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/application-mark.blade.php",
+            "size": 428,
+            "hash": "bce785db5cecfb84b1ed5cc7305239c882480142abd85745547ee617f53d98ee"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/authentication-card-logo.blade.php",
+            "size": 466,
+            "hash": "8a97ce83fed15f287f192736bd2b08c6167fc35db2fe7b0a69cb4c045b123b2b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/authentication-card.blade.php",
+            "size": 278,
+            "hash": "d7f055a8786b00405aa9497d2619dd45ea67887cb863d59401252fc7a48138ae"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/banner.blade.php",
+            "size": 3064,
+            "hash": "8f3a74dc889d86188c505055b036bf03b443d9af6d934be61af5e889f1809e64"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/button.blade.php",
+            "size": 404,
+            "hash": "48d3a3b0d0e12960450b6ac3c15d1de54f73e67f2af10e92c5e2b1d5a3a54af5"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/checkbox.blade.php",
+            "size": 139,
+            "hash": "5d048298b839f56c19503cea59688c6d31576874a3f799d66450811af1d90f4a"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/confirmation-modal.blade.php",
+            "size": 1271,
+            "hash": "f63129f7ce89584641930c27fd07333c77938dbb796bb3cffb5df6fb259cce3b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/confirms-password.blade.php",
+            "size": 1666,
+            "hash": "c2e1dc95d059940754bc5160db6efa33ab69d32405c1bcec108bcb91f0516298"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/danger-button.blade.php",
+            "size": 395,
+            "hash": "fcb2b0397b6f229ca6f40688f65759f80cadbbb60eca66b103280dd72f322f1e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/dialog-modal.blade.php",
+            "size": 451,
+            "hash": "bdc5e7beea4633ebace1e454abea9d280b18a7d2e4db5fe09799a7d3e9c4d700"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/dropdown-link.blade.php",
+            "size": 217,
+            "hash": "f9efed8927f37b4b1afca34af9924296ba4a85350e77cdbfc26c340c06cd955d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/dropdown.blade.php",
+            "size": 1545,
+            "hash": "3c3c4b2bf1a4e7d908b86c44fa1133dd1dbd269a009b91ef0d23ef70733853fc"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/form-section.blade.php",
+            "size": 896,
+            "hash": "ee4a23a098a29877a4161189022e0706e198952a0befa7ad21d26f3a4e30d26f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/input-error.blade.php",
+            "size": 128,
+            "hash": "eb1bb45f96e0893cde9d8a60bc247340cf85ff1670d721529115b3f63c346661"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/input.blade.php",
+            "size": 199,
+            "hash": "c78a9bd64dabfe0df5a1d6c336e23be7f8a102a6330e0a53939ad2f9dbdf9388"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/label.blade.php",
+            "size": 143,
+            "hash": "ae90330137ff955f0717de778bd134622926f67807339dda043d27ed2c42da69"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/modal.blade.php",
+            "size": 1792,
+            "hash": "f6dbf84ac644cf0cec0861f65b828afb23512aab321f0b89309443f391cd1089"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/nav-link.blade.php",
+            "size": 605,
+            "hash": "68dd26a311758ea91cd58c4eb5b495929b0b64788b486429d92e34922bfd700a"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/responsive-nav-link.blade.php",
+            "size": 688,
+            "hash": "0ad49bc6202148f9a914d5379154c25f27b43149a0ed2774f38e3047a57e907b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/secondary-button.blade.php",
+            "size": 393,
+            "hash": "52266b595818c878ca31ac1c3a3c1ada0977a0e0fb71a9db7da9fb215e5a8932"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/section-border.blade.php",
+            "size": 124,
+            "hash": "cd8ac794e539a9b725ae530f81b4ae3de35e4d0a3b67c0a72b4d61ffaae82ddf"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/section-title.blade.php",
+            "size": 332,
+            "hash": "3654089ec9ebe2aff8daf8c72ef275d77d7261589a2428af8d2ab56642524896"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/switchable-team.blade.php",
+            "size": 892,
+            "hash": "2f4eebfc12c9aafbfafad154ff4fc573a4926f00a1d538fc6e7396537f873096"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/validation-errors.blade.php",
+            "size": 355,
+            "hash": "952929f28e7eabf7a43c1ace14273c8bf342537fd6ee6f98904057e9e7d84b01"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/welcome.blade.php",
+            "size": 6987,
+            "hash": "0d7c267087e6af44d0bc384466ff0538a87ef73cae4077e58f89e95869ae9865"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/customers/addCustomer.blade.php",
+            "size": 11016,
+            "hash": "08f96083effa75400fef3ef156184c5d66b8846e2f66f3933ac0b9180dd51fed"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/customers/customerList.blade.php",
+            "size": 20308,
+            "hash": "aa89f7b257d076da17485bffebfd0cfcbd9e74144f8fdf0ac27c42977803aa39"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/customers/customers.blade.php",
+            "size": 4930,
+            "hash": "86b4a9b19ee9c8bdfd2f196de3844e93e3c33a3351ffbff84ac324bbc4d0db43"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/customers/importCustomer.blade.php",
+            "size": 12572,
+            "hash": "d6d2ba23a25586932a4065803986f2909e6ccca1ec4af9e0e7eb8c2f2e832fc2"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/customers/updateCustomer.blade.php",
+            "size": 11611,
+            "hash": "81694fb0f2078dc243b2e48b780bf4b86363ef85017c1bb9debdb49cd9e6d4b3"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/dash/dash.blade.php",
+            "size": 14944,
+            "hash": "46f9bc60c4dce766bf3132122b205f85a9cdc617e953d9b9dc053c3e90a6e332"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/addExpense.blade.php",
+            "size": 7880,
+            "hash": "5900a92d8ff9b973c92a1822b59f696e891219843d9d175c0046a3ead1b7b84c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/addExpenseCategory.blade.php",
+            "size": 4348,
+            "hash": "623386140b5bf30e9d11cd4f9952d9e3494742b36b0dd18834421f010f7f1db2"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/expenseCategoryList.blade.php",
+            "size": 10514,
+            "hash": "70e2599f6f6b656b7be40410ab24e3a7ee33c58cb37e39428346d242c7761c77"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/expenses.blade.php",
+            "size": 4869,
+            "hash": "f869c4f0cd42cb146e67e62c59dcce89af1ed13ed5f74359a12da8d3e3d79cac"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/expensesList.blade.php",
+            "size": 10105,
+            "hash": "e8be9e3fa2712b9fe24fcad1803e843de262d630273a636e98742bdada54d10e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/updateExpense.blade.php",
+            "size": 7572,
+            "hash": "09e9e8beb9fa616aa75a409fe60ff2cebf34266e9d83d5b38f08a605a2f027f9"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/expenses/updateExpenseCategory.blade.php",
+            "size": 4247,
+            "hash": "d968b44409d3b34b1b7f7d29ae33125b6098ec107208c83dcb57df5f3ba16329"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/emails/team-invitation.blade.php",
+            "size": 921,
+            "hash": "b480f3de7a5788e6909c0d331e24e94aac1f9627dd821e2110f77dacbcd1d638"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/bar-print.blade.php",
+            "size": 3020,
+            "hash": "658c715ab8c2fdde2f23bb4c30da067dbb8463596a43e4d3a1aa8db85895633d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/create-basket.blade.php",
+            "size": 19546,
+            "hash": "158a3e9e97be7644d3ec32caf7c3e4f054d30116676c3556a944a7ba163256ec"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/create-fruit.blade.php",
+            "size": 13127,
+            "hash": "2b6c23693529cef2c49172d3c1c3fcf0b70239d154280bcbed0d6839872fe241"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/edit-fruit.blade.php",
+            "size": 9102,
+            "hash": "50b388e18f1457d1d643491e1b32e4581c2f455e9b2f8a549788619094151a64"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/fruit-mgmt.blade.php",
+            "size": 6157,
+            "hash": "857606b08126cc0c100fbaccfef5d6cf541e5c701a27fed998f5f0fe94f41892"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/prod-details.blade.php",
+            "size": 4303,
+            "hash": "4c7d2f9f944f15bcf2da7327cf12145b421fb658567e5075f27f2e3ea60297a7"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/qr-bar.blade.php",
+            "size": 17109,
+            "hash": "6ddf20c69ec5f733b6e462e9e7f8e72a3131034eb770855fd182a49c17a30ccd"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/fruit-mgmt/view-baskets.blade.php",
+            "size": 11337,
+            "hash": "8370e818cf4c4668f57e39fdb09490ca62efe821dc0e5be25b1343f97fc0d725"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/add_category.blade.php",
+            "size": 6362,
+            "hash": "10a3f297ee56f89898d874a4804c0fed3588f6b915b8806f50330819d72516c7"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/add_color.blade.php",
+            "size": 0,
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/add_item.blade.php",
+            "size": 14754,
+            "hash": "e2e13048708581c39a5d1ff289c6105b968188f2f2623d68e9117b602d0f76f8"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/card_print.blade.php",
+            "size": 3322,
+            "hash": "4652809e3fec92d17755c4164c373f6ea61649efeba8d6cc5eb7dcf61f555cd3"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/category_list.blade.php",
+            "size": 11199,
+            "hash": "a47846b46d67962a2bb44c47a87aafc0c782fc3fa5bb4582493b6e99e9b8e59d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/edit_category.blade.php",
+            "size": 4283,
+            "hash": "c389109632c259bb52ae29d0e5bb389d37c6578e6d90b054fe6b7472bbd0e363"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/edit_item.blade.php",
+            "size": 11275,
+            "hash": "c3420a93847b1c87b66cde3fe6ca0fe65beedd6f303ca5cec01764223ad49463"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/importItem.blade.php",
+            "size": 12410,
+            "hash": "8d3b08633ec7a7ea8d78338c76342a0dc9aab8e6e78eb99f52015b1998e13488"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/item-details.blade.php",
+            "size": 4204,
+            "hash": "4f6ab4a38a0b8f872659ce64923a896b4f9fa86285f94011b3284376ec4b780b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/item.blade.php",
+            "size": 10306,
+            "hash": "529ce110d64d42269b5d904fb4b50b018ea83001c7b04e2f7cbd84390e048ff6"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/item_genarate.blade.php",
+            "size": 17146,
+            "hash": "2aa235ae97004c9d92a1ca2a82e24085eeb7f24c5e7960477b7080c968875586"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/item/item_list.blade.php",
+            "size": 20470,
+            "hash": "e5310ce97fe72c82e3ca59bae7e468c4235100d835c0f2cebf60b42b0abed2ed"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/app.blade.php",
+            "size": 1311,
+            "hash": "2374c6b90afad59e0e90d9946ec86c7b6053522059eb5ec9ac0ea38c69e11026"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/footer.blade.php",
+            "size": 296,
+            "hash": "a2ef33769b6024daf584cdd6ea29c8187d423471f6bac466e3b079e0e8fcfc12"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/guest.blade.php",
+            "size": 820,
+            "hash": "13835ee6bf2bb7786ada39d3313dfb57bed67a1e04159dca1a48729e0900d7b3"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/header.blade.php",
+            "size": 5219,
+            "hash": "1d9cfd4b3dcc817c7c5ff6be892f50c03f263b11ab5c5390ba1d05df9b962bbc"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/master.blade.php",
+            "size": 2414,
+            "hash": "e9c0d21d1e35342af40bb3a9d2dea45ff1ec1a17ac51bb4e8ea3a7773d7c467e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/addMobileItem.blade.php",
+            "size": 43468,
+            "hash": "df1ce033a629119575a2e09d5bf4c96c66069ee2e704b132d9abc806b32b4c40"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobile.blade.php",
+            "size": 3466,
+            "hash": "184e23cfaf0c864a993aea1157ba39cb8e388f960697830dc04f4a4ece59ef8e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobileBilling.blade.php",
+            "size": 34079,
+            "hash": "f1d64455a014e03d038f023b0927aa0ab2730970ac0d51c62b0df1f532abf63b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobileCustomer.blade.php",
+            "size": 9954,
+            "hash": "f19b5b46209874de1bb4f4c8d20631d8fa06cb4007e8e051fb6a3b918a7dc313"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobileEdit.blade.php",
+            "size": 47811,
+            "hash": "9b0cff256c1e960827beaee868ddb384b877e2fde5cebffaf23dc4512c1c86d7"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobileInvoice.blade.php",
+            "size": 7387,
+            "hash": "a88cb886e9ed2a49e770faab5d9d459b61337a3b479e23a59356f6b3d430f1c8"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/mobile/mobileView.blade.php",
+            "size": 27852,
+            "hash": "c61a669f7588cbd3400c2221b8e558e81e2d6aab245bfdd3402166d34ec4fba1"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/bar-print.blade.php",
+            "size": 3021,
+            "hash": "9e766a1766830fd43080c9354d6cb6643aea73397cec9be8312adb39fdbce801"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/edit-product.blade.php",
+            "size": 14219,
+            "hash": "c0ff62d8ac0f3dc48c004bd049407076561174676baa6b41aac43b3829fba042"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/pooja-dash.blade.php",
+            "size": 3871,
+            "hash": "97e10704c9d97a5caa9dae83e85b49a91a872b148b787836776b1d345ef45835"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/pooja-mgmt.blade.php",
+            "size": 18077,
+            "hash": "143a0b86eb540d012120065d0995119e31b89ad70fa137ee97f26ab7e29b01b0"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/prod-details.blade.php",
+            "size": 3714,
+            "hash": "bae62bfceb0eca7e5b2c15d7e6a140a0ef0e08b003ac84cc273dc54aec05b383"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/pooja-mgmt/qr-bar.blade.php",
+            "size": 16523,
+            "hash": "714aa76b53b2f134552b190474f47a2a028675eed4274925059dd292592f435a"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/production/production-edit.blade.php",
+            "size": 5481,
+            "hash": "1a1ec21662b19760172e4ceb5ba651ffc2f2bd5b4b13835634bdc01877fc99a7"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/production/production.blade.php",
+            "size": 8110,
+            "hash": "e8a27c1e7e2db22e9af795d48675959318aab38ec0ac9a27eb224fc68a1afacc"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/delete-user-form.blade.php",
+            "size": 2316,
+            "hash": "0ed4de2a74d31c5930013b92c813a6d931016e8638a5328cb70f7859d053c103"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/logout-other-browser-sessions-form.blade.php",
+            "size": 5128,
+            "hash": "563b85408c7156d3dcec0d4a85e4b201f1772ded12f5c2442675d1fa551b66f9"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/show.blade.php",
+            "size": 1439,
+            "hash": "140a1a9a3a81f88f767348bf5ba2dd54b5e76362ad55fc09039a1ecedc2fc656"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/two-factor-authentication-form.blade.php",
+            "size": 5609,
+            "hash": "47508ed973e5ba040b8a0d8a3b9ef175e5649e343d08b3ecb8706dd2c7fdb379"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/update-password-form.blade.php",
+            "size": 1615,
+            "hash": "433d0d62a27bd137c32660f7827cc953906b4fedcb7680cb280944b02e1737d1"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/profile/update-profile-information-form.blade.php",
+            "size": 4289,
+            "hash": "8d058c5fb78b38eed6785ddacfc31a691f5b2ffbbb32d67a9b400b8da5c39e53"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/reports/reports.blade.php",
+            "size": 5589,
+            "hash": "473cbd2ff346d8a4cb2fa2da65cdcd3119ab51acfde0b9d17730c101e47d6470"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/reports/stockReport.blade.php",
+            "size": 12362,
+            "hash": "01546513a2ec54da8bca3020a98c89f4e8ba0caa75c0c69f20a5695cbc14945c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/billing.blade.php",
+            "size": 140026,
+            "hash": "da60e9d1aebf0aca04b6ae2d7755944dda6a8e2dab6d39905d3591be443b10ab"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/dueAmount.blade.php",
+            "size": 29672,
+            "hash": "8ec04fa19c834df535c9a0f25cbdccc07d1930b942cf12580a0871469b363d6b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/dueBilling.blade.php",
+            "size": 30538,
+            "hash": "1f1cb755957b6e37c0ecc9cd53543f5954f2421bd1115fbd03836363cb5d6529"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/sales.blade.php",
+            "size": 5383,
+            "hash": "6658f53bea33ff92b4fdf16081f33250c081c2c303df6d22ff442dae14013ee0"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/salesItems.blade.php",
+            "size": 30839,
+            "hash": "d3c1933189f87ff0b1b487e94178f3bad325724ffb4bc7d0e1adce092d56f0b1"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/salesPayment.blade.php",
+            "size": 17504,
+            "hash": "0be7fa79863a6c5846cfd3e7f28759e73f1d18bf3407e1178459ef4dbc4d6711"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/salesReturnList.blade.php",
+            "size": 11707,
+            "hash": "142213df1b5a9bf78ecaa252d5c253646a3e49e68883602a0030ba7dd1aa515c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/addBranch.blade.php",
+            "size": 7074,
+            "hash": "8e716297528a177ca870ec9bca44e5d43b1a61c527a38ff39cd743dfd38543e9"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/addUnit.blade.php",
+            "size": 4698,
+            "hash": "2d4a1bdbe31270cfc48d57c204e6912c1550eb9834287e5f69814359ff1d265b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/changePassword.blade.php",
+            "size": 5470,
+            "hash": "010ec6b30c9c77dcb6466183893309fdb638549f9ddcd1fd6100070123b224d0"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/changeSite.blade.php",
+            "size": 11893,
+            "hash": "4a6f5fcc8016136da36b634c7bd90d54bd635e849f731c1aa2250415f55b1ba9"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/editBranch.blade.php",
+            "size": 7557,
+            "hash": "3ad977359613f3158f020fe518f374d71462ce3dd047c81158cbfdeebf87d460"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/editUnit.blade.php",
+            "size": 4541,
+            "hash": "627fd33927e00ec74a2f98b3e31aec28f8472a091093ac418111e089d0853f9f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/settings.blade.php",
+            "size": 7121,
+            "hash": "cc05cbfd52463361ec16297e36b27c6285c46d3f3564e33b1cf0c9b14a69a676"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/settings/siteSettings.blade.php",
+            "size": 10142,
+            "hash": "a523313e754ba12b6d4d88270cbf733fe25dcffd41d128b725ef0b855a1c459b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/addStock.blade.php",
+            "size": 5344,
+            "hash": "4fa0b1c6dad4a47ea8852e255b73ec9b33de05746c814f0f42bee1e120317c4e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/stock.blade.php",
+            "size": 4876,
+            "hash": "3b108b2707dd76d82a4e911bc3ce51dbb4d307caa36c2bf8411799aeaac92730"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/stockCount.blade.php",
+            "size": 9077,
+            "hash": "85640fa7a1634c3db749afdb03418a99680f59d9dac41375b91de343cb700880"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/stockCountReport.blade.php",
+            "size": 6732,
+            "hash": "6722567f4c842807d958b534f753d99a9cbe3e5f64567ffe61fb4ad4e335f737"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/stockUpdateRecords.blade.php",
+            "size": 11835,
+            "hash": "6acf8a26eb3fa592a889b9fdb9ee9ebbbc28debd36204a4e3c19666ff57f89c4"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/updateStock.blade.php",
+            "size": 15439,
+            "hash": "5bb0e94d123305902c98a780535d533e3136280a58d284d3db0cc30f3c1f3a76"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/stock/viewStock.blade.php",
+            "size": 16705,
+            "hash": "144f67e8d6c80ca7e60d6a180f84335df6ede2eacdba60a392c03c672f4d5d71"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/suppliers/addSupplier.blade.php",
+            "size": 11344,
+            "hash": "5f35a3eb9ae24bc1ff62eeadc9ca9f47a725e5e5b3f10270bd2b7e70dbdf16cf"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/suppliers/importSupplier.blade.php",
+            "size": 11925,
+            "hash": "a663c187cb7594106cdac24890ddc26e7f0bdb0dabbfd96d1a3a9ac9dcb439ec"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/suppliers/supplierList.blade.php",
+            "size": 20413,
+            "hash": "bbe2efe821f5fb7c8f033f3693e21d59c5d762e42ab2dd0113fad7b174865688"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/suppliers/suppliers.blade.php",
+            "size": 5116,
+            "hash": "2b1603c8ffd773c930289a6b4d97693024413bfeaa166679fe524cd05f6fe851"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/suppliers/updateSupplier.blade.php",
+            "size": 9390,
+            "hash": "d0c3ba56bf1881e9219e2590efd6ca4e051a9743a4c99416c0a55b71a1ef5b4d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/addPermission.blade.php",
+            "size": 5282,
+            "hash": "8354b873f9af5385bc3aa947e3a68ae5d66e22d6c5804987af71a64c24004671"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/addRole.blade.php",
+            "size": 5825,
+            "hash": "5efbba097b7676d052d0a7118ec74f696092ff87e70b98088fb921736b2b16fa"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/addUsers.blade.php",
+            "size": 10033,
+            "hash": "bd22fdef148652098e31eacd1f041345fd59f87f3c31836f966181a154064f85"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/permissionList.blade.php",
+            "size": 15920,
+            "hash": "4857d33197d7cceb54351552679115d73946317c1e1fac1decd832052f54af73"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/rolesList.blade.php",
+            "size": 15000,
+            "hash": "66df6fad2a44a415c37fe266c9a0618ce1e0d6ad83cb516b121c006586cc03f7"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/updatePermission.blade.php",
+            "size": 5365,
+            "hash": "4c8b42851899f8ed2d4260b951ff78c7d2b5dd2960bba6bf64998ec70c851604"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/updateRole.blade.php",
+            "size": 4161,
+            "hash": "5ecd5a502bba554d3310981908b59879e84a454e323ef5b4b17f1f0ef42192a6"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/updateUsers.blade.php",
+            "size": 10343,
+            "hash": "c1dbaafe35180e1295aaf088f8de707a14664529b8034d757d795f156a1c4cbf"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/users.blade.php",
+            "size": 7296,
+            "hash": "688c4c183d6876dbd7adf34e36ada87ceefc211cbb627cce4e4a06de15b854da"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/users/usersList.blade.php",
+            "size": 20894,
+            "hash": "0077381cf0a240f9407df5729d59006a7d4475b9688016866b7cc57619de73bc"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/vendor/pagination"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/cache/data"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/salePaymentDetails.blade.php",
+            "size": 18025,
+            "hash": "da51d834276f16db77202c07ed6fbd7b0cbdf242b1afe5a173c3cdb758e47c4f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/sales/returnView.blade.php",
+            "size": 6941,
+            "hash": "2c833ff029472238eda5b4d5aa9eb53a6ee81c170a1c9bdff62fc5365c252111"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_/Laravel/1_silicon_radon/elegancejewel-pos"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/add-item.svg",
+            "size": 1348,
+            "hash": "c0e629b8c18c4e6cd5b083321cfebd40bc8cb9eea1c190b03f5e322bf2e879fa"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/billing.png",
+            "size": 816,
+            "hash": "a4545d4213e485b1ee171223b55766f5353940ffecffb364a452417e4d6656bb"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/billing.svg",
+            "size": 1685,
+            "hash": "a7ec3b5290f28ad32d7910b5dd031523784fa94f0ebe1cf2d3b83f2d788c442b"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/branch-mgmt.png",
+            "size": 16132,
+            "hash": "878895a0677ed1df740b3bce558cc19f15cdc850edabd48fae2472eb0f1bc03f"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/customer.png",
+            "size": 818,
+            "hash": "9afd65f683bbc99bdeee7ec77cb41caeced37f372bfaf9b22699eac07af8c0fb"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/customer.svg",
+            "size": 1957,
+            "hash": "d12e13f519c86bc59d5ba852e129de2f930f59d5da56d598091e404e0b501148"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/dash.png",
+            "size": 342,
+            "hash": "c5626654b946cbb35c00f5a8dd4563e3b3f0a959ee104f6aae2ad89469df4b18"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/dash.svg",
+            "size": 281,
+            "hash": "9c176dde744415a9b6699664cf6f36f6619507179310c26af8d9a4b209a60594"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/expenses.png",
+            "size": 1206,
+            "hash": "04ca590e1c5b104a7fabe771e4c62b668a3a588c6cb75ea7572a1f3fd87ae471"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/expenses.svg",
+            "size": 667,
+            "hash": "2ed083e700434ec94425198dda6ffdafe1eef01cb5cf8af59cebf39913d166ac"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/fruit.png",
+            "size": 6388,
+            "hash": "3926d5bc4c9f93865d6f11955717bfaa4e62ea8f1ca7058d0c3383e26564dadb"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/installment.svg",
+            "size": 2277,
+            "hash": "85b533faac654f16f6abb8a477faffc21a4bcc479a9af5c14835fa49992a434d"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/items.png",
+            "size": 486,
+            "hash": "c7fb6de8534c40e1f6d6e7f1725a21e693eb198d053cb4f386c19b33b4d4d07e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/items.svg",
+            "size": 818,
+            "hash": "c5a36d186375c3a4e66222a929f0f2115aa9d92592538edfa6d2f002f126210c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/product-management.png",
+            "size": 20310,
+            "hash": "5c2efa65b02dfde79a3dc0afb15b8e4ff61df0324cf503c94d50471b12f64251"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/production.png",
+            "size": 6585,
+            "hash": "b138f7769762e3618033c921c7b88c603e61092115fa8bab5833ea66f469cd26"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/reports.png",
+            "size": 486,
+            "hash": "7b3e1925effd5a15ccd57da309082a0746c87ac1a3f5d71940632da9e56a3b09"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/reports.svg",
+            "size": 478,
+            "hash": "83e73d421b2072ae5cee7895fae64bf41e0b6684d1805cfcec27ad10fea8fe8c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/sales.png",
+            "size": 961,
+            "hash": "d56aa0c899a3ec93c4d7eaad1263738859a97214535bebd6c51b822599637146"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/sales.svg",
+            "size": 1907,
+            "hash": "fd80ff337fc2d96b3c1c3359bb9b32f2aef40208e684ef33b5ba4a2a781e0671"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/settings.png",
+            "size": 738,
+            "hash": "d55491266c1630288e077d325b4a81dffcd273cf8cd117f27f91227e5f00868d"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/settings.svg",
+            "size": 1694,
+            "hash": "0b54da2201d28e50b165d316df702c8e0d441128d1c30d94a2dd51cc66d5a17d"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/stock.png",
+            "size": 434,
+            "hash": "97c9af1dda097d95b00f112d3df55144a6d4d0249af0f1fc40464285c821b977"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/stock.svg",
+            "size": 549,
+            "hash": "14136ffbfff068ca45e17ffad0e25263d1dc811faa3884f14fda59ac4795c799"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/suppliers.png",
+            "size": 654,
+            "hash": "f4117112644d02ee237156f71f8663e38001a86c96ef7979d31c8981d09cd11f"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/suppliers.svg",
+            "size": 2402,
+            "hash": "99e934a3619cc181b075816a9850feb3c507a5236d504aaaf177bd5879a88965"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/users.png",
+            "size": 605,
+            "hash": "783c4783d082b6b63a79e1e3900b601d5a8a2826896aa6931b7b81c594e6349e"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/users.svg",
+            "size": 1204,
+            "hash": "092156722d46db0304ceb092ce92a3493e01f2abbbd1faad5160b466ad4efa2c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/main-panel/btn-icons/view-item.svg",
+            "size": 1109,
+            "hash": "a6c732e584152bb2600492cd6fb90c7a67b5b0862151aaa4d5989ad3c53c2f9e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/bootstrap-4.blade.php",
+            "size": 2084,
+            "hash": "1d23c366f66dc8550df37a12fcdd289fe70d515ea342823c6384dc1c560ef576"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/bootstrap-5.blade.php",
+            "size": 4288,
+            "hash": "f91411ca06a5fa9b8e3cd3f0518fe850407a1f4950aee8b69006cff6bfb1a9e4"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/default.blade.php",
+            "size": 1864,
+            "hash": "2205f52d941e60016202d99ef30b14a2a9a7035ed07540101b95edf912b0161f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/semantic-ui.blade.php",
+            "size": 1682,
+            "hash": "65c3c25864a35c7cca8db328a26cd63be69d1313e455c2021bbea5dfcc940ce6"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/simple-bootstrap-4.blade.php",
+            "size": 1053,
+            "hash": "d3d6c6816c024f603d5273987c22bdccc84dc77e3bb2a3c8b8dc4fa20adc72c0"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/simple-bootstrap-5.blade.php",
+            "size": 1172,
+            "hash": "097ddcaabc065fc33f4f5aa2804caafa13fdea5e1c7bcdff2460e6b60f1f0a54"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/simple-default.blade.php",
+            "size": 773,
+            "hash": "292420c1e358e01e13ec8ac540b2d17f7812d058d46da1f720c5463c7aa55aee"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/simple-tailwind.blade.php",
+            "size": 2081,
+            "hash": "a2192a88ebfe1bed9c8ef8732b06ce28b68842634de3c86562ea7e7bf09fadd6"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/vendor/pagination/tailwind.blade.php",
+            "size": 10853,
+            "hash": "2afe32fd8abc12eb175a6f64a666ae69392bc02e01013cb851d345b475240dd1"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_/Laravel/1_silicon_radon/elegancejewel-pos/storage"
+        },
+        {
+            "type": "folder",
+            "name": "public/D_/Laravel/1_silicon_radon/elegancejewel-pos/storage/logs"
+        },
+        {
+            "type": "file",
+            "name": "public/D_/Laravel/1_silicon_radon/elegancejewel-pos/storage/logs/laravel.log",
+            "size": 27088,
+            "hash": "f34b31ef760dcc7682ba213e06635098fe437dc6ea5094ca67d96495cb4d3411"
+        }
+    ]
+}
