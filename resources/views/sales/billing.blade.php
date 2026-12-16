@@ -448,7 +448,7 @@
                                             class="w-20 h-20 object-cover rounded-xl border border-white/10 shadow-md">
                                     </center>
                                     <span class="flex flex-col text-xs text-center h-fit gap-0.5 mt-1" id="stored-items">
-                                        <p class="truncate price-text price font-bold text-sky-400">Rs. {{ number_format($item->retail_price, 2) }}</p>
+                                        <p class="truncate price-text price font-bold text-sky-400">{{ $item->retail_price }}</p>
                                         <p class="truncate text-slate-100 font-medium">{{ $item->item_name }}</p>
                                         <p class="truncate text-slate-400">Qty : {{ $item->quantity }}</p>
                                     </span>
