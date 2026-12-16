@@ -17,7 +17,7 @@ class Item extends Model
             return asset('upload/item/' . $this->image_path);
         }
 
-        return asset('upload/item/default.png'); // Default image
+        return asset('images/placeholders/mobile-part-glass.svg'); // Glassy mobile part placeholder
     }
 
     use HasFactory;

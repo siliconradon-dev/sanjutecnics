@@ -426,34 +426,31 @@
                 <div id="searchResults"
                     class="grid grid-cols-3 max-xl:grid-cols-5 max-lg:grid-cols-4 max-[600px]:grid-cols-2 max-[400px]:grid-cols-2 gap-3 overflow-y-auto p-3">
                     @foreach ($items as $item)
-                        <button class="add-to-storage" data-id="{{ $item->id }}"
+                        <button class="add-to-storage rounded-xl overflow-hidden border border-white/10 bg-[#162032]/80 backdrop-blur-md hover:border-sky-400/60 transition-all shadow-lg" data-id="{{ $item->id }}"
                             data-item_name="{{ $item->item_name }}" data-item_code="{{ $item->item_code }}"
                             data-addQuantity="{{ $item->addQuantity }}" data-description="{{ $item->description }}"
                             data-purchase_price="{{ $item->purchase_price }}"
                             data-retail_price="{{ $item->retail_price }}"
                             data-wholesale_price="{{ $item->wholesale_price }}"
                             {{ $item->quantity == 0 ? 'disabled' : '' }}
-                            style="background-color: {{ $item->quantity == 0 ? '#e0e0e0' : '#ffffff' }}; cursor: {{ $item->quantity == 0 ? 'not-allowed' : 'pointer' }};">
+                            style="opacity: {{ $item->quantity == 0 ? '0.45' : '1' }}; cursor: {{ $item->quantity == 0 ? 'not-allowed' : 'pointer' }};">
                             <div
-                                class="bg-[#029ED90F] xl:h-[160px] max-xl:aspect-[4/5] flex flex-col justify-between rounded-md">
+                                class="xl:h-[172px] max-xl:aspect-[4/5] flex flex-col justify-between rounded-xl">
                                 <span
-                                    class="bg-[{{ $settings[7]->value }}] h-1/6 rounded-t-md text-white flex justify-center items-center text-sm {{ $item->minimum_qty > $item->quantity ? 'bg-red-500' : '' }}">
+                                    class="bg-sky-500/20 border-b border-white/10 h-1/6 rounded-t-xl text-sky-300 font-semibold flex justify-center items-center text-xs px-2 {{ $item->minimum_qty >= $item->quantity ? 'bg-rose-500/30 text-rose-200' : '' }}">
                                     <p class="truncate">{{ $item->item_code }}</p>
                                 </span>
-                                <div class="flex flex-col justify-between p-1 h-5/6">
+                                <div class="flex flex-col justify-between p-2 h-5/6">
                                     <center>
-                                        @if (!empty($item->getImageUrlAttribute()))
-                                            <img src="{{ $item->getImageUrlAttribute() }}" alt="Product image"
-                                                style="width: 80px; height: 80px; border-radius:5px;">
-                                        @else
-                                            <img src="/images/placeholder.jpg" alt="Placeholder image"
-                                                style="width: 80px; height: 80px; border-radius: 5px;">
-                                        @endif
+                                        <img src="{{ $item->getImageUrlAttribute() }}"
+                                            onerror="this.src='{{ asset('images/placeholders/mobile-part-glass.svg') }}'"
+                                            alt="{{ $item->item_name }}"
+                                            class="w-20 h-20 object-cover rounded-xl border border-white/10 shadow-md">
                                     </center>
-                                    <span class="flex flex-col text-xs text-center h-fit" id="stored-items">
-                                        <p class="truncate price-text price">{{ $item->retail_price }}</p>
-                                        <p class="truncate">{{ $item->item_name }}</p>
-                                        <p class="truncate">Quantity : {{ $item->quantity }}</p>
+                                    <span class="flex flex-col text-xs text-center h-fit gap-0.5 mt-1" id="stored-items">
+                                        <p class="truncate price-text price font-bold text-sky-400">Rs. {{ number_format($item->retail_price, 2) }}</p>
+                                        <p class="truncate text-slate-100 font-medium">{{ $item->item_name }}</p>
+                                        <p class="truncate text-slate-400">Qty : {{ $item->quantity }}</p>
                                     </span>
                                 </div>
                             </div>
