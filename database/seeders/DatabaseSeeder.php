@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
         // \Illuminate\Support\Facades\DB::statement('ALTER TABLE sales_items ADD CONSTRAINT sales_items_items_id_foreign FOREIGN KEY (items_id) REFERENCES items (id)');
 
         $this->call([
+            SettingsSeeder::class,
             WatchComponentsSeeder::class,
             MobileItemsSeeder::class,
         ]);

@@ -214,7 +214,7 @@
 
                 <div class="flex justify-end">
                     <button type="submit"
-                        class="px-6 py-2 bg-[{{ $settings[7]->value}}] text-white rounded-lg hover:bg-blue-700">
+                        class="px-6 py-2 bg-[{{ $settings[7]->value ?? '#0ea5e9' }}] text-white rounded-lg hover:bg-blue-700">
                         Add Repair Job
                     </button>
                 </div>
@@ -244,7 +244,7 @@
                     class="bg-gray-50 border border-gray-300 text-gray-900 text-xs rounded-lg py-3 px-2.5 max-md:w-full"
                     placeholder="30" />
                 <button type="submit"
-                    class="py-3 px-5 bg-[{{ $settings[7]->value}}] text-white rounded-lg text-sm max-md:w-full">Search</button>
+                    class="py-3 px-5 bg-[{{ $settings[7]->value ?? '#0ea5e9' }}] text-white rounded-lg text-sm max-md:w-full">Search</button>
             </div>
         </form>
     </div>

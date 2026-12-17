@@ -74,6 +74,26 @@ Route::get('/run-migrations', function () {
     }
 });
 
+Route::get('/run-seeders', function () {
+    try {
+        Artisan::call('db:seed', ['--force' => true]);
+        $seedOutput = Artisan::output();
+        Artisan::call('cache:clear');
+        Artisan::call('view:clear');
+
+        return response()->json([
+            'status' => 'success',
+            'message' => 'Seeders ran and caches cleared successfully.',
+            'output' => $seedOutput
+        ]);
+    } catch (\Exception $e) {
+        return response()->json([
+            'status' => 'error',
+            'message' => $e->getMessage()
+        ], 500);
+    }
+});
+
 Route::get('/dashboard', [SiteSettingsController::class, 'showDashboard'])->name('main_panel');
 
 //clean  cache
